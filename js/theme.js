@@ -1,5 +1,5 @@
 // ---------------------------------------------------------------------------
-// theme.js — six palettes, one switcher.
+// theme.js — every palette in THEMES below, one switcher.
 //
 // The stylesheet owns every colour; this file only stamps data-theme on the
 // root and runs the wipe that hides the swap. Nothing here knows a hex value

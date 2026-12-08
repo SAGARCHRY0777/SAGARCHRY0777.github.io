@@ -91,19 +91,15 @@ export function initNameType() {
     const mean = sum / chars.length;
 
     // normalise around the mean: what one letter gains, the others give back,
-    // so the line does not grow and reflow
-    let changed = false;
+    // so the line does not grow and reflow. A letter that has settled is not
+    // written to, so the DOM goes quiet until the pointer moves again.
     chars.forEach((c) => {
       c.target = BASE + AMOUNT * (c.g - mean);
       const next = lerp(c.w, c.target, 0.14);
       if (Math.abs(next - c.w) > 0.05) {
         c.w = next;
         c.el.style.fontStretch = `${clamp(c.w, 62, 125).toFixed(1)}%`;
-        changed = true;
       }
     });
-
-    // when everything has settled, stop touching the DOM until the pointer moves
-    if (!changed && px < -9000) measured = measured;
   });
 }
