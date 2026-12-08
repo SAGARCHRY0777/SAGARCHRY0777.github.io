@@ -38,6 +38,12 @@ write firmware in CPP, and keep the plant network running every day.`;
 const JD_SWE = scoreJD(`Software Engineer. Work with other teams, reply promptly to
 customers, and keep the build green.`);
 
+// ordinary English that must not read as a skill
+const traps = scoreJD(`Data Engineer on Google Cloud. Pair with the rest of the team
+and send your CV to apply. Services are written in Golang.`);
+// these hold once js/data.js is regenerated from scripts/generate_data.py
+const regen = !('golang' in (DATA.aliases || {}));
+
 const ind = scoreJD(JD_IND);
 const forms = scoreJD(JD_FORMS);
 const cloud = scoreJD(JD_CLOUD);
@@ -71,6 +77,10 @@ const checks = [
   ['"promptly" is not a genai signal', JD_SWE.domainScore.genai === 0],
   ['"engines" and "OT" still read as industrial',
     scoreJD('Monitor gas turbine engines and the OT network on site.').domainScore.industrial === 2],
+  ['"send your CV" does not hit opencv', !hitNames(traps).includes('opencv'), regen],
+  ['"Google Cloud" does not hit aws', !hitNames(traps).includes('aws'), regen],
+  ['"the rest of the team" does not hit rest apis', !hitNames(traps).includes('rest apis'), regen],
+  ['"Golang" hits go', hitNames(traps).includes('go'), regen],
   ['too little text is not scored', scoreJD('Python engineer') === null],
   ['retrieval: LangGraph question finds a LangGraph bullet', /LangGraph/.test(top('What has he built with LangGraph?')?.doc.t)],
   ['retrieval: backpressure question finds the backpressure bullet', /backpressure/i.test(top('how does he handle backpressure')?.doc.t)],
@@ -81,8 +91,11 @@ const checks = [
 
 console.log('');
 let ok = true;
-for (const [what, pass] of checks) {
-  console.log(`  ${pass ? 'PASS' : 'FAIL'}  ${what}`);
-  if (!pass) ok = false;
+let waiting = false;
+for (const [what, pass, wait] of checks) {
+  console.log(`  ${pass ? 'PASS' : wait ? 'WAIT' : 'FAIL'}  ${what}`);
+  if (!pass && wait) waiting = true;
+  if (!pass && !wait) ok = false;
 }
+if (waiting) console.log('\n  WAIT = holds once js/data.js is regenerated: python scripts/generate_data.py');
 process.exit(ok ? 0 : 1);

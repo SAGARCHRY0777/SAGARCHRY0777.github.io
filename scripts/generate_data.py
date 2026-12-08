@@ -267,12 +267,16 @@ def build(p: dict) -> dict:
         # deliberately NOT aliased: scada, plc, opc ua, modbus, historian.
         # He works on industrial data, but has not touched those protocols —
         # aliasing them to "industrial" would claim experience he lacks.
-        "computer vision": "opencv", "cv": "opencv", "object detection": "yolo",
+        "computer vision": "opencv", "object detection": "yolo",
         "deep learning": "pytorch", "neural network": "pytorch",
         "mlops": "docker", "model serving": "onnx runtime",
-        "microservice": "microservices", "rest": "rest apis", "api": "rest apis",
+        "microservice": "microservices", "restful": "rest apis", "api": "rest apis",
         "sql": "postgresql", "postgres": "postgresql", "nosql": "mongodb",
-        "aws": "aws", "cloud": "aws",
+        "aws": "aws", "golang": "go",
+        # deliberately NOT aliased: cv, cloud, rest. They are ordinary English
+        # in a JD ("send your CV", "Google Cloud", "the rest of the team") and
+        # would match opencv / aws / rest apis on prose. Likewise "golang" is
+        # the spelling to look for, because a bare "go" is a verb.
         "pub/sub": "event-driven pub-sub", "pubsub": "event-driven pub-sub",
         "kafka": "", "spark": "", "azure": "", "gcp": "",   # honest misses stay misses
     }
