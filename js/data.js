@@ -125,7 +125,7 @@ export const DATA = {
           "w": 10
         },
         {
-          "t": "Built an offline hybrid Q&A assistant over test reports - a deterministic analytics engine answers numeric questions (the LLM never computes numbers) and agentic LangGraph RAG covers the rest: BM25 + ChromaDB hybrid search, cross-encoder reranking, NL-to-SQL on DuckDB, local Qwen2.5 on Ollama.",
+          "t": "Built an offline hybrid Q&A assistant over test reports - a deterministic analytics engine answers numeric questions (the LLM never computes numbers) and a LangGraph RAG pipeline covers the rest: BM25 + ChromaDB hybrid search, cross-encoder reranking, NL-to-SQL on DuckDB, local Qwen2.5 on Ollama.",
           "tags": [
             "genai"
           ],
@@ -804,7 +804,7 @@ export const DATA = {
       ],
       "points": [
         {
-          "t": "Fine-tuned Qwen2.5-3B with QLoRA (NF4 4-bit base, LoRA r=16 on attention + MLP) on an 8 GB laptop GPU, cutting held-out answer perplexity from 197 to 21.",
+          "t": "Fine-tuned Qwen2.5-3B with QLoRA (NF4 4-bit base, LoRA r=16 on attention + MLP) on an 8 GB laptop GPU, cutting held-out answer perplexity from 188 to 22.",
           "tags": [
             "genai",
             "dl"
@@ -1260,7 +1260,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Built an offline hybrid Q&A assistant over test reports - a deterministic analytics engine answers numeric questions (the LLM never computes numbers) and agentic LangGraph RAG covers the rest: BM25 + ChromaDB hybrid search, cross-encoder reranking, NL-to-SQL on DuckDB, local Qwen2.5 on Ollama.",
+      "t": "Built an offline hybrid Q&A assistant over test reports - a deterministic analytics engine answers numeric questions (the LLM never computes numbers) and a LangGraph RAG pipeline covers the rest: BM25 + ChromaDB hybrid search, cross-encoder reranking, NL-to-SQL on DuckDB, local Qwen2.5 on Ollama.",
       "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
       "tags": [
         "backend",
@@ -1824,7 +1824,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Fine-tuned Qwen2.5-3B with QLoRA (NF4 4-bit base, LoRA r=16 on attention + MLP) on an 8 GB laptop GPU, cutting held-out answer perplexity from 197 to 21.",
+      "t": "Fine-tuned Qwen2.5-3B with QLoRA (NF4 4-bit base, LoRA r=16 on attention + MLP) on an 8 GB laptop GPU, cutting held-out answer perplexity from 188 to 22.",
       "src": "LLM Fine-Tuning Lab - QLoRA on a Single 8 GB GPU",
       "tags": [
         "dl",
@@ -2018,6 +2018,13 @@ export const DATA = {
       "src": "positioning · backend",
       "tags": [
         "backend"
+      ]
+    },
+    {
+      "t": "GATE 2025, Data Science & Artificial Intelligence (DA): All India Rank 2177.",
+      "src": "recognition",
+      "tags": [
+        "achievement"
       ]
     },
     {
@@ -2806,6 +2813,7 @@ export const DATA = {
     "gcp": ""
   },
   "achievements": [
+    "GATE 2025, Data Science & Artificial Intelligence (DA): All India Rank 2177.",
     "Top 10 Finalist - HumanAIze YouData.ai Hackathon (out of 150 teams); built a scalable NLP pipeline for document classification. Hack2skill certificate (ID: 2024H2S06EH10008).",
     "5th Place - CODE RED 2024 Hackathon (24-hour event); led a team of 4 to build a marine-life classification system using CNNs, real-time image processing, and transfer learning.",
     "Machine Learning Specialization - Stanford / DeepLearning.AI (Coursera), Dec 2023",
