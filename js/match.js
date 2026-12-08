@@ -18,6 +18,10 @@ import { throwLane } from './patchbay.js';
 /**
  * Terms a job description might reasonably ask for. Membership here only makes
  * a word a CANDIDATE; whether it counts as a match is decided by DATA.vocab.
+ * It is the one list both sides of the score are counted over: a candidate in
+ * the JD is a hit if the profile has it and a gap if not, and a word that is
+ * not on it (load, schema, monitoring) is neither. Go is listed as 'golang':
+ * a bare "go" is a verb.
  */
 const LEXICON = [
   'kafka', 'spark', 'flink', 'hadoop', 'airflow', 'dbt', 'snowflake', 'databricks',
@@ -30,12 +34,17 @@ const LEXICON = [
   'kubernetes', 'docker', 'pytorch', 'tensorflow', 'onnx', 'fastapi', 'redis',
   'postgresql', 'mongodb', 'aws', 'langchain', 'langgraph', 'rag', 'mcp',
   'yolo', 'detectron2', 'opencv', 'lstm', 'arima', 'xgboost', 'lightgbm',
-  'prometheus', 'opentelemetry', 'websockets', 'microservices', 'go', 'python',
+  'prometheus', 'opentelemetry', 'websockets', 'microservices', 'golang', 'python',
   'react', 'typescript', 'sql', 'nosql', 'ci/cd', 'git', 'linux',
   'anomaly detection', 'predictive maintenance', 'time series', 'forecasting',
   'computer vision', 'sensor fusion', 'lidar', 'nlp', 'transformers', 'bert',
   'prompt engineering', 'embeddings', 'vector database', 'agentic',
   'distributed systems', 'system design', 'event driven', 'pub/sub', 'streaming',
+  'scikit-learn', 'pandas', 'numpy', 'keras', 'openai', 'ollama', 'chromadb',
+  'asyncio', 'jwt', 'rbac', 'mysql', 'javascript', 'html', 'css', 'rest apis',
+  'github actions', 'keda', 'object detection', 'segmentation', 'point cloud', 'slam',
+  'feature engineering', 'transfer learning', 'reranking', 'observability',
+  'autoscaling', 'model serving', 'concurrency', 'data structures',
 ];
 
 // Domain signals decide which of his five resume variants to recommend.
@@ -85,6 +94,7 @@ for (const [term, where] of Object.entries(DATA.vocab)) {
 const ALIASES = new Map(
   Object.entries(DATA.aliases || {}).map(([a, r]) => [norm(a), r ? norm(r) : ''])
 );
+const TECH = new Set(LEXICON.map(norm));
 
 /**
  * Does `text` contain `term` as a whole phrase? Its plural counts ("PLCs",
@@ -101,28 +111,30 @@ export function scoreJD(raw) {
   const text = norm(raw);
   if (text.length < 30) return null;
 
-  // ---- 1. what he has that the JD asks for ------------------------------- #
-  const hits = new Map();
+  // ---- 1. every profile term the JD mentions, by any spelling ------------ #
+  const found = new Map();
   for (const [term, where] of VOCAB) {
-    if (has(text, term)) hits.set(term, where);
+    if (has(text, term)) found.set(term, where);
   }
-  // aliases: a JD saying "k8s" is asking for kubernetes
+  // aliases: a JD saying "k8s" is asking for kubernetes. A spelling that is
+  // itself a candidate ("sql", "pub/sub") is counted under its own name.
   for (const [alias, real] of ALIASES) {
-    if (!real) continue;
-    if (has(text, alias) && VOCAB.has(real)) hits.set(real, VOCAB.get(real));
+    if (real && VOCAB.has(real) && has(text, alias)) {
+      found.set(TECH.has(alias) ? alias : real, VOCAB.get(real));
+    }
   }
 
-  // ---- 2. what the JD asks for that he does not have --------------------- #
+  // ---- 2. each candidate the JD asks for is a hit or a gap ---------------- #
+  const hits = new Map();
   const gaps = [];
   for (const raw of LEXICON) {
     const term = norm(raw);
+    if (found.has(term)) { hits.set(term, found.get(term)); continue; }
     if (!has(text, term)) continue;
-    if (VOCAB.has(term) || hits.has(term)) continue;
-    const mapped = ALIASES.get(term);
-    if (mapped && (VOCAB.has(mapped) || hits.has(mapped))) continue;
-    // a term already covered by a longer matched phrase is not a gap
-    if ([...hits.keys()].some((h) => h.includes(term))) continue;
-    if (!gaps.includes(raw)) gaps.push(raw);
+    // inside a longer phrase he matched: "lidar" in "lidar camera sensor fusion"
+    const longer = [...found.keys()].find((f) => has(f, term));
+    if (longer) hits.set(term, found.get(longer));
+    else if (!gaps.includes(raw)) gaps.push(raw);
   }
 
   // ---- 3. domain read ---------------------------------------------------- #

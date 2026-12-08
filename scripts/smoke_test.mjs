@@ -39,15 +39,16 @@ const JD_SWE = scoreJD(`Software Engineer. Work with other teams, reply promptly
 customers, and keep the build green.`);
 
 // ordinary English that must not read as a skill
-const traps = scoreJD(`Data Engineer on Google Cloud. Pair with the rest of the team
-and send your CV to apply. Services are written in Golang.`);
+const traps = scoreJD(`Data Engineer on Google Cloud. Pair with the rest of the team,
+go above and beyond, and send your CV to apply. Services are written in Golang.
+Knowledge of load testing, schema design and monitoring.`);
 // these hold once js/data.js is regenerated from scripts/generate_data.py
 const regen = !('golang' in (DATA.aliases || {}));
 
 const ind = scoreJD(JD_IND);
 const forms = scoreJD(JD_FORMS);
 const cloud = scoreJD(JD_CLOUD);
-for (const [name, r] of [['industrial', ind], ['cloud-data', cloud], ['plurals + compact', forms]]) {
+for (const [name, r] of [['industrial', ind], ['cloud-data', cloud], ['plurals + compact', forms], ['traps', traps]]) {
   console.log(`\n-- ${name}`);
   console.log('   score   :', r.score);
   console.log('   variant :', r.variant);
@@ -80,7 +81,12 @@ const checks = [
   ['"send your CV" does not hit opencv', !hitNames(traps).includes('opencv'), regen],
   ['"Google Cloud" does not hit aws', !hitNames(traps).includes('aws'), regen],
   ['"the rest of the team" does not hit rest apis', !hitNames(traps).includes('rest apis'), regen],
-  ['"Golang" hits go', hitNames(traps).includes('go'), regen],
+  ['"Golang" is a hit', hitNames(traps).includes('golang'), regen],
+  ['"go above and beyond" does not hit go', !hitNames(traps).includes('go')],
+  ['generic words (load, schema, monitoring) are not scored as hits',
+    !['load', 'schema', 'monitoring'].some((t) => hitNames(traps).includes(t))],
+  ['a term inside a longer profile phrase is a hit, not a gap',
+    scoreJD('Perception engineer for LiDAR-camera sensor fusion on vehicles.').gaps.length === 0],
   ['too little text is not scored', scoreJD('Python engineer') === null],
   ['retrieval: LangGraph question finds a LangGraph bullet', /LangGraph/.test(top('What has he built with LangGraph?')?.doc.t)],
   ['retrieval: backpressure question finds the backpressure bullet', /backpressure/i.test(top('how does he handle backpressure')?.doc.t)],
