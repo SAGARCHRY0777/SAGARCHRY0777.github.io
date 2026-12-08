@@ -166,7 +166,7 @@ export function renderMarquees() {
     a.innerHTML = tech.map((t) => `<span class="marquee__item">${escapeHtml(t)}</span>`).join('');
   }
   if (b) {
-    const domain = ['IT-OT pipelines', 'Predictive maintenance', 'Anomaly detection',
+    const domain = ['IT-OT pipelines', 'Sensor fault detection', 'Anomaly detection',
       'Sensor fusion', 'RAG over technical reports', 'Agentic workflows',
       'Model serving at scale', 'Industry 4.0'];
     b.innerHTML = domain.map((t) => `<span class="marquee__item">${escapeHtml(t)}</span>`).join('');
