@@ -1,7 +1,7 @@
 // Score a job description against Sagar's real profile.
 //
-//   node 05_website/scripts/score_jd.mjs path/to/jd.txt
-//   cat jd.txt | node 05_website/scripts/score_jd.mjs
+//   node scripts/score_jd.mjs path/to/jd.txt      (from the repo root)
+//   cat jd.txt | node scripts/score_jd.mjs
 //
 // Reuses the site's match.js, so the numbers here are exactly what the MATCH
 // console on the live site produces — one implementation, not two. Gaps are
@@ -28,7 +28,7 @@ async function readInput() {
   const file = process.argv[2];
   if (file) return readFileSync(file, 'utf8');
   if (process.stdin.isTTY) {
-    console.error('usage: node score_jd.mjs <jd-file>   (or pipe the JD on stdin)');
+    console.error('usage: node scripts/score_jd.mjs <jd-file>   (or pipe the JD on stdin)');
     process.exit(2);
   }
   const chunks = [];
