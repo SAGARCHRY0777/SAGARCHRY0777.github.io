@@ -2635,6 +2635,9 @@ export const DATA = {
     "tf-idf": [
       "Disaster Tweet Classification"
     ],
+    "anomaly detection": [
+      "Machine Learning"
+    ],
     "time-series": [
       "Sales Trend Analysis & Time-Series Forecasting"
     ],
