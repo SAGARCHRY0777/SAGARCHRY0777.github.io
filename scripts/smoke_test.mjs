@@ -71,7 +71,9 @@ const top = (q) => retrieve(q, 1)[0];
 
 const checks = [
   ['industrial JD picks the industrial resume', ind.variant === 'industrial'],
-  ['industrial JD scores as a strong match', ind.score >= 75],
+  // 70, not 75: the profile no longer claims "predictive maintenance" (his test-bed work is sensor-
+  // fault detection), so it is an honest gap here; with it back in the profile the score is 75+
+  ['industrial JD scores as a strong match', ind.score >= 70],
   ['industrial JD matches python, kubernetes, anomaly detection, time series',
     ['python', 'kubernetes', 'anomaly detection', 'time series'].every((t) => hitNames(ind).includes(t))],
   ['industrial JD names kafka, opc ua, mqtt as gaps',

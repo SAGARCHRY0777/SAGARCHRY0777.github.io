@@ -235,6 +235,8 @@ def build(p: dict) -> dict:
         corpus.append((text.lower(), f"positioning · {key}"))
     for cap in caps:
         corpus.append((cap["items"].__str__().lower(), cap["label"]))
+    # "anomaly & fault detection" states "anomaly detection" too: spell shared words out
+    corpus = [(re.sub(r"(\w+) & (\w+) (\w+)", r"\1 \3 and \2 \3", t), w) for t, w in corpus]
 
     CAPABILITY_PHRASES = [
         "anomaly detection", "predictive maintenance", "time-series", "forecasting",
