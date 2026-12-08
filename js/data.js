@@ -6,8 +6,7 @@ export const DATA = {
     "first": "Sagar",
     "location": "Bengaluru, India",
     "area": "HSR Layout, Bengaluru",
-    "email": "sagar16ch07@gmail.com",
-    "phone": "[removed]"
+    "email": "sagar16ch07@gmail.com"
   },
   "links": {
     "linkedin": "https://www.linkedin.com/in/sagar-chaudhary777/",
@@ -1652,13 +1651,6 @@ export const DATA = {
       ]
     },
     {
-      "t": "[removed]",
-      "src": "availability",
-      "tags": [
-        "logistics"
-      ]
-    },
-    {
       "t": "Willing To Relocate: Yes - willing to relocate anywhere in India",
       "src": "availability",
       "tags": [
@@ -1674,13 +1666,6 @@ export const DATA = {
     },
     {
       "t": "Location Summary: Open to roles across India. Priority order: Bengaluru > Pune > Hyderabad > Mumbai > Gurugram/NCR.",
-      "src": "availability",
-      "tags": [
-        "logistics"
-      ]
-    },
-    {
-      "t": "[removed]",
       "src": "availability",
       "tags": [
         "logistics"

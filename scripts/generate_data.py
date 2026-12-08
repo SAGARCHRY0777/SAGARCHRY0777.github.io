@@ -121,7 +121,8 @@ def build(p: dict) -> dict:
     # ---- capability matrix ------------------------------------------------ #
     caps = []
     for key, group in p["skills"].items():
-        items = [s.strip() for s in group["items"].split(",") if s.strip()]
+        # split at commas outside parentheses: "CNNs (YOLO, Detectron2)" stays one item
+        items = [s.strip() for s in re.split(r",(?![^()]*\))", group["items"]) if s.strip()]
         caps.append({"key": key, "label": group["label"], "items": items})
 
     # ---- timeline --------------------------------------------------------- #
@@ -195,8 +196,8 @@ def build(p: dict) -> dict:
     for a in p["achievements"]:
         facts.append({"t": a["text"], "src": "recognition", "tags": ["achievement"]})
 
-    for key in ("notice_period", "expected_ctc", "willing_to_relocate", "work_mode",
-                "location_summary", "why_looking", "total_experience",
+    for key in ("notice_period", "willing_to_relocate", "work_mode",
+                "location_summary", "total_experience",
                 "highest_qualification", "international"):
         facts.append({"t": f'{key.replace("_", " ").title()}: {ab[key]}',
                       "src": "availability", "tags": ["logistics"]})
@@ -216,6 +217,10 @@ def build(p: dict) -> dict:
     for cap in caps:
         for item in cap["items"]:
             add(re.sub(r"\s*\(.*?\)", "", item), cap["label"])
+            # the named tools inside the brackets are skills too (YOLO, XGBoost, QLoRA ...)
+            for inner in re.findall(r"\(([^)]*)\)", item):
+                for part in re.split(r",| / ", inner):
+                    add(part, cap["label"])
     for s in systems:
         for tech in s["stack"]:
             add(re.sub(r"\s*\(.*?\)", "", tech), s["name"])
@@ -279,7 +284,6 @@ def build(p: dict) -> dict:
             "location": ident["location"],
             "area": ident["base_area"],
             "email": ident["email"],
-            "phone": ident["phone"],
         },
         "links": links,
         "headline": ab["linkedin_headline"],

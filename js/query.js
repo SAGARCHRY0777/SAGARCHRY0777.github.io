@@ -97,7 +97,7 @@ export function initQuery() {
     src.innerHTML = '';
 
     if (!hits.length) {
-      type(`Nothing in the profile answers that. The corpus is 68 grounded facts compiled from profile.json — if it is not in there, this console will not make something up. Try asking about IT-OT pipelines, LSTM forecasting, RAG, LiDAR fusion, model serving, notice period or expected compensation.`);
+      type(`Nothing in the profile answers that. The corpus is 68 grounded facts compiled from profile.json — if it is not in there, this console will not make something up. Try asking about IT-OT pipelines, LSTM forecasting, RAG, LiDAR fusion, model serving or notice period.`);
       return;
     }
 
