@@ -30,9 +30,14 @@ Industry 4.0 IIoT predictive maintenance. RAG over maintenance reports a plus.`;
 const JD_CLOUD = `Data Engineer. Azure Databricks, Spark, Snowflake, dbt, Terraform, Scala,
 Airflow, Power BI. Build lakehouse pipelines on GCP and Azure.`;
 
+// plurals and compact spellings of terms he does not have
+const JD_FORMS = `Controls engineer. Read PLCs and historians over OPCUA, report in PowerBI,
+write firmware in CPP, and keep the plant network running every day.`;
+
 const ind = scoreJD(JD_IND);
+const forms = scoreJD(JD_FORMS);
 const cloud = scoreJD(JD_CLOUD);
-for (const [name, r] of [['industrial', ind], ['cloud-data', cloud]]) {
+for (const [name, r] of [['industrial', ind], ['cloud-data', cloud], ['plurals + compact', forms]]) {
   console.log(`\n-- ${name}`);
   console.log('   score   :', r.score);
   console.log('   variant :', r.variant);
@@ -54,6 +59,10 @@ const checks = [
   ['cloud-data JD scores as a poor match', cloud.score < 25],
   ['cloud-data JD falls back to the master resume', cloud.variant === 'master'],
   ['no gap is a term he has', [...ind.gaps, ...cloud.gaps].every((g) => !have.has(g))],
+  ['plurals are gaps too: PLCs, historians',
+    ['plc', 'historian'].every((t) => forms.gaps.includes(t))],
+  ['compact spellings are gaps too: OPCUA, PowerBI, CPP',
+    ['opc ua', 'power bi', 'c++'].every((t) => forms.gaps.includes(t))],
   ['too little text is not scored', scoreJD('Python engineer') === null],
   ['retrieval: LangGraph question finds a LangGraph bullet', /LangGraph/.test(top('What has he built with LangGraph?')?.doc.t)],
   ['retrieval: backpressure question finds the backpressure bullet', /backpressure/i.test(top('how does he handle backpressure')?.doc.t)],

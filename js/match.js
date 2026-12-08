@@ -86,10 +86,15 @@ const ALIASES = new Map(
   Object.entries(DATA.aliases || {}).map(([a, r]) => [norm(a), r ? norm(r) : ''])
 );
 
-/** Does `text` contain `term` as a whole phrase? */
+/**
+ * Does `text` contain `term` as a whole phrase? Its plural counts ("PLCs",
+ * "historians"), and so does its compact spelling ("OPCUA", "PowerBI",
+ * "CPP" for c++).
+ */
 function has(text, term) {
-  const t = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  return new RegExp(`(^|[^a-z0-9])${t}([^a-z0-9]|$)`, 'i').test(text);
+  const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const compact = term.replace(/ /g, '').replace(/\+/g, 'p');
+  return new RegExp(`(^|[^a-z0-9])(${esc(term)}|${esc(compact)})(e?s)?([^a-z0-9]|$)`, 'i').test(text);
 }
 
 export function scoreJD(raw) {
