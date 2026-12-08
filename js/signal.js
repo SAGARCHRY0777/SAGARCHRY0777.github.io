@@ -2,7 +2,7 @@
 // signal.js — live anomaly detector, in two domains.
 //
 // TIME     a trailing-window z-score with EWMA smoothing and a hysteresis
-//          latch: the same detector shape that runs on the test bed.
+//          latch. Illustrative: the test-bed models are not this detector.
 // SPECTRUM a real radix-2 FFT of the same buffer, plotted in ORDERS (multiples
 //          of shaft speed) — which is how rotating machinery is actually
 //          diagnosed. Inject the fault and the time trace barely twitches
