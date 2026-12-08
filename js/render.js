@@ -284,21 +284,3 @@ export function renderPortrait() {
     <span class="portrait__lines" aria-hidden="true"></span>
     <span class="portrait__tag">Bengaluru · hover to release</span>`;
 }
-
-/**
- * Artifact build only. A sandboxed viewer cannot start a file download, so a
- * PDF link there would look live and do nothing. Point at the repo instead.
- */
-export function renderDownloadsNotice() {
-  const host = $('[data-downloads]');
-  if (!host) return;
-  host.innerHTML = RESUMES.map((r) => `
-    <span class="dl__row" data-variant="${r.key}">
-      <b>PDF</b>
-      <span>${escapeHtml(r.label)} — ${escapeHtml(r.note)}</span>
-      <span>·</span>
-    </span>`).join('') +
-    `<p class="note" style="margin-top:var(--s-3)">
-       Downloads are disabled in this preview. The PDFs ship with the deployed site.
-     </p>`;
-}
