@@ -42,19 +42,19 @@ const LEXICON = [
 const DOMAIN = {
   industrial: ['industrial', 'manufacturing', 'plant', 'factory', 'ot', 'iiot',
     'iot', 'scada', 'plc', 'sensor', 'telemetry', 'predictive maintenance',
-    'test bed', 'testbed', 'engine', 'engines', 'industry 4.0', 'automation', 'machine health'],
+    'test bed', 'engine', 'industry 4.0', 'automation', 'machine health'],
   genai: ['llm', 'genai', 'generative', 'rag', 'agent', 'agentic', 'prompt',
     'chatbot', 'langchain', 'langgraph', 'embedding', 'vector', 'mcp', 'openai'],
   cv: ['computer vision', 'perception', 'detection', 'segmentation', 'lidar',
     'camera', 'adas', 'autonomous', 'image', 'video', 'yolo', 'annotation'],
-  mlops: ['mlops', 'platform', 'serving', 'inference', 'kubernetes', 'deploy',
-    'observability', 'autoscal', 'latency', 'throughput', 'ci/cd', 'sre'],
-  backend: ['backend', 'api', 'apis', 'microservice', 'microservices', 'distributed',
+  mlops: ['mlops', 'platform', 'serving', 'inference', 'kubernetes', 'deploy', 'deployment',
+    'observability', 'autoscaling', 'latency', 'throughput', 'ci/cd', 'sre'],
+  backend: ['backend', 'api', 'microservice', 'distributed',
     'event driven', 'scalable', 'scalability', 'concurrency', 'golang', 'database',
     'queue', 'broker'],
 };
-// prefix-style entries above ('autoscal', 'scalab') are matched as whole words
-// of any suffix via has() below — see domainHit.
+// each entry is matched as a whole word by has() below, plural and compact
+// spelling included ("engines", "testbed"), so neither is listed twice.
 
 const VARIANT_LABEL = {
   industrial: 'INDUSTRIAL — IT-OT & predictive maintenance',
@@ -126,9 +126,9 @@ export function scoreJD(raw) {
   }
 
   // ---- 3. domain read ---------------------------------------------------- #
-  // whole-word (or word-prefix) matching: 'ot' must not match 'remote',
-  // 'engine' must not match 'engineer', 'api' must not match 'rapid'
-  const domainHit = (w) => new RegExp(`(^|[^a-z0-9])${norm(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[a-z]*([^a-z0-9]|$)`, 'i').test(text);
+  // whole words (plural allowed): 'ot' must not match 'other',
+  // 'engine' must not match 'engineer', 'prompt' must not match 'promptly'
+  const domainHit = (w) => has(text, norm(w));
   const domainScore = {};
   for (const [key, words] of Object.entries(DOMAIN)) {
     domainScore[key] = words.reduce((n, w) => n + (domainHit(w) ? 1 : 0), 0);

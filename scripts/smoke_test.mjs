@@ -34,6 +34,10 @@ Airflow, Power BI. Build lakehouse pipelines on GCP and Azure.`;
 const JD_FORMS = `Controls engineer. Read PLCs and historians over OPCUA, report in PowerBI,
 write firmware in CPP, and keep the plant network running every day.`;
 
+// domain words are whole words: engine is not engineer, ot is not other
+const JD_SWE = scoreJD(`Software Engineer. Work with other teams, reply promptly to
+customers, and keep the build green.`);
+
 const ind = scoreJD(JD_IND);
 const forms = scoreJD(JD_FORMS);
 const cloud = scoreJD(JD_CLOUD);
@@ -63,6 +67,10 @@ const checks = [
     ['plc', 'historian'].every((t) => forms.gaps.includes(t))],
   ['compact spellings are gaps too: OPCUA, PowerBI, CPP',
     ['opc ua', 'power bi', 'c++'].every((t) => forms.gaps.includes(t))],
+  ['"Software Engineer" alone is not industrial', JD_SWE.domainScore.industrial === 0],
+  ['"promptly" is not a genai signal', JD_SWE.domainScore.genai === 0],
+  ['"engines" and "OT" still read as industrial',
+    scoreJD('Monitor gas turbine engines and the OT network on site.').domainScore.industrial === 2],
   ['too little text is not scored', scoreJD('Python engineer') === null],
   ['retrieval: LangGraph question finds a LangGraph bullet', /LangGraph/.test(top('What has he built with LangGraph?')?.doc.t)],
   ['retrieval: backpressure question finds the backpressure bullet', /backpressure/i.test(top('how does he handle backpressure')?.doc.t)],
