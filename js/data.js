@@ -12,26 +12,26 @@ export const DATA = {
     "linkedin": "https://www.linkedin.com/in/sagar-chaudhary777/",
     "github": "https://github.com/SAGARCHRY0777",
     "inferno_repo": "https://github.com/SAGARCHRY0777/inferno",
-    "inferno_demo": "https://inferno-ny28.onrender.com/",
+    "inferno_demo": "https://sagarchry0777.github.io/demo/inferno/",
     "website": "https://sagarchry0777.github.io"
   },
-  "headline": "AI Engineer | Industrial & Manufacturing AI | GenAI, RAG & Agentic Systems | MLOps",
+  "headline": "AI Engineer | Industrial ML & GenAI | Live sensor-fault detection + offline RAG for aero-engine testing | Python, PyTorch, XGBoost, LangGraph, Agentic AI | MLOps",
   "availability": {
     "start": "2025-04",
     "notice": "20-45 days",
     "notice_full": "20-45 days (negotiable)",
     "mode": "Open to all - onsite, hybrid and fully remote",
     "locations": "Open to roles across India. Priority order: Bengaluru > Pune > Hyderabad > Mumbai > Gurugram/NCR.",
-    "experience": "1 year 4 months (Apr 2025 - present, incl. 7-month internship converted to full-time)",
+    "experience": "1 year 8 months (Apr 2025 - present, incl. 7-month internship converted to full-time)",
     "experience_start": "2025-04"
   },
   "summaries": {
-    "master": "AI Engineer specializing in industrial and manufacturing AI. Builds end-to-end IT-OT data pipelines that ingest high-frequency plant sensor data in real time, trains deep-learning models (PyTorch, TensorFlow, CNNs, LSTM time-series, LiDAR-camera sensor fusion), and applies Generative AI - RAG (LangChain), agentic workflows (LangGraph, MCP), chunking strategies, prompt engineering, and prompt-to-template design - to turn operational data into business decisions. Ships to production with MLOps practices: Docker, Kubernetes with autoscaling, CI/CD, and full observability. Strong foundation in Python, PostgreSQL (SQL) and NoSQL databases, distributed systems, and scalable event-driven architectures.",
-    "industrial": "AI Engineer specializing in industrial and manufacturing AI (Industry 4.0 / IIoT). Architects end-to-end IT-OT data pipelines that ingest high-frequency plant and engine sensor data over raw TCP/IP in real time, and trains deep-learning time-series models (LSTM, PyTorch) for trend forecasting, anomaly detection and predictive maintenance on live test runs. Designs event-driven publish-subscribe architectures that decouple ingestion, processing and streaming so new sensor types are added by configuration, not code. Applies Generative AI - RAG over technical test reports and agentic natural-language-to-SQL workflows - to put operational data directly in the hands of plant engineers. Ships to production with Docker, Kubernetes autoscaling, CI/CD and full observability.",
-    "genai": "AI Engineer specializing in Generative AI and agentic systems. Builds production RAG pipelines end to end - chunking strategy, embedding selection (Nomic, Gemini), ChromaDB vector stores, cross-encoder reranking and prompt-to-template design - and stateful multi-step agents with LangGraph and MCP that route between tools for natural-language-to-SQL and automated report generation. Serves LLMs across Ollama, OpenAI and Gemini behind a streaming FastAPI layer. Backs it with real deep-learning depth (PyTorch, LSTM, CNNs, BERT) and production MLOps: Docker, Kubernetes with KEDA autoscaling, CI/CD, Prometheus and OpenTelemetry observability.",
-    "cv": "Computer Vision / Perception Engineer with production deep-learning experience across autonomous-driving and ADAS systems. Built multi-modal 3D object detection fusing LiDAR point clouds (SFA3D) with CNN-based camera detections (YOLOv8) using confidence-weighted IoU association - 92.44% / 80.23% AP (easy / hard) on the KITTI benchmark - including LiDAR-to-camera extrinsic calibration via RANSAC/PROSAC and Gaussian/Weighted NMS post-processing. Shipped a production driver foot-monitoring ADAS system combining segmentation, keypoint and object detection with ZoeDepth monocular depth inference. Strong PyTorch, OpenCV and Open3D foundation, with the MLOps skills (Docker, Kubernetes, ONNX Runtime, CI/CD) to take models from benchmark to production.",
-    "mlops": "ML Platform / MLOps Engineer who builds the infrastructure that serves models at scale. Designed and shipped a horizontally-scalable inference platform - stateless async FastAPI gateway, Redis-Streams broker, shared-nothing worker pool - with dynamic request batching, backpressure with hysteresis, at-least-once delivery via consumer-group reclaim, and O(1) WebSocket result routing that lifted a 120-client ceiling. Runs it on Kubernetes with KEDA queue-depth autoscaling, GitHub Actions CI, Prometheus metrics, OpenTelemetry tracing and ONNX Runtime serving. Backed by real modelling depth in PyTorch (LSTM, CNNs) and production Python/Go distributed-systems experience.",
-    "backend": "Backend Engineer building distributed, event-driven systems in Python and Go. Architected real-time data pipelines ingesting high-frequency sensor streams over raw TCP/IP sockets and delivering them to clients over WebSockets at sub-second latency, with asynchronous processing and multithreaded batched writes that sustain continuous high-volume load. Designs microservice and publish-subscribe architectures, models normalized PostgreSQL schemas alongside NoSQL stores, and secures APIs with JWT and role-based access control. Ships with Docker, Kubernetes, CI/CD and full observability - plus applied ML and GenAI experience for teams building AI-backed products."
+    "master": "AI Engineer building production ML and GenAI systems for a national aerospace manufacturer’s engine test facility: real-time telemetry ingestion (~140 sensor channels at 10 Hz), live sensor-fault detection (83% alarm precision on real faults) and an offline hybrid RAG assistant that passed 2,604/2,604 live audit questions. Trains deep-learning and gradient-boosted models (PyTorch, CNNs, LSTM/TCN time-series, XGBoost, LightGBM, LiDAR-camera sensor fusion) and applies Generative AI - RAG, agentic workflows (LangGraph, LangChain), evaluation gates and prompt-injection defence. Ships with Docker and CI/CD on a strong base of Python, PostgreSQL/NoSQL, distributed systems and event-driven architecture, and built Inferno, a personal inference platform with MCP agents, Kubernetes autoscaling and full observability.",
+    "industrial": "AI Engineer specializing in industrial and manufacturing AI (Industry 4.0 / IIoT). Architects end-to-end IT-OT data pipelines that ingest high-frequency plant and engine sensor data over raw TCP/IP in real time, and builds sensor-fault detection and forecasting models (XGBoost, LightGBM, PyTorch, Chronos-2) that run live on engine tests - 83% alarm precision on real faults, false alarms cut from 2.9 to 1.4/hour. Designs event-driven publish-subscribe architectures that decouple ingestion, processing and streaming so new sensor types are added by configuration, not code. Applies Generative AI - RAG over technical test reports and agentic natural-language-to-SQL workflows - to put operational data directly in the hands of plant engineers. Ships to production with Docker and CI/CD, and built Inferno, a personal inference platform with Kubernetes autoscaling and full observability.",
+    "genai": "AI Engineer specializing in Generative AI and agentic systems. Builds production RAG pipelines end to end - chunking strategy, embedding selection (Nomic), ChromaDB vector stores, cross-encoder reranking and prompt-to-template design - and stateful multi-step LangGraph agents that route between tools for natural-language-to-SQL and automated report generation. Serves local and OpenAI-compatible LLMs (Ollama, Qwen2.5) behind a streaming FastAPI layer, gated by evaluation - the production assistant passed 2,604/2,604 live audit questions. Backs it with deep-learning depth (PyTorch, LSTM, CNNs, BERT), Docker and CI/CD, and built Inferno, a personal inference platform with an MCP agent server, Kubernetes with KEDA autoscaling, Prometheus and OpenTelemetry.",
+    "cv": "Computer Vision / Perception Engineer with production deep-learning experience across autonomous-driving and ADAS systems. Built multi-modal 3D object detection fusing LiDAR point clouds (SFA3D) with CNN-based camera detections (YOLOv8) using confidence-weighted IoU association - 92.44% / 80.23% AP (easy / hard) on the KITTI benchmark - including LiDAR-to-camera extrinsic calibration via RANSAC/PROSAC and Gaussian/Weighted NMS post-processing. Shipped a production driver foot-monitoring ADAS system combining segmentation, keypoint and object detection with ZoeDepth monocular depth inference. Strong PyTorch, OpenCV and Open3D foundation, with Docker and CI/CD to take models from benchmark to production, and built Inferno, a personal inference platform serving ONNX Runtime models on Kubernetes.",
+    "mlops": "ML Platform / MLOps Engineer who builds the infrastructure that serves models at scale. Designed and shipped a horizontally-scalable inference platform - stateless async FastAPI gateway, Redis-Streams broker, shared-nothing worker pool - with dynamic request batching, backpressure with hysteresis, at-least-once delivery via consumer-group reclaim, and O(1) WebSocket result routing that lifted a 120-client ceiling. Runs it on Kubernetes with KEDA queue-depth autoscaling, GitHub Actions CI, Prometheus metrics, OpenTelemetry tracing and ONNX Runtime serving. Also ships offline production ML for an aerospace engine test facility (checksum-pinned models, replay-verified releases), backed by PyTorch, XGBoost/LightGBM and Python/Go distributed-systems experience.",
+    "backend": "Backend Engineer building distributed, event-driven systems in Python and Go. Architected real-time data pipelines ingesting high-frequency sensor streams over raw TCP/IP sockets and delivering them to clients over WebSockets at sub-second latency, with asynchronous processing and multithreaded batched writes that sustain continuous high-volume load. Designs microservice and publish-subscribe architectures, models normalized PostgreSQL schemas alongside NoSQL stores, and secures APIs with JWT and role-based access control. Ships with Docker and CI/CD, and built Inferno, a personal inference platform on Kubernetes with full observability - plus applied ML and GenAI experience for teams building AI-backed products."
   },
   "readouts": [
     {
@@ -77,14 +77,17 @@ export const DATA = {
       "stack": [
         "Python",
         "FastAPI",
-        "LangChain",
+        "PyTorch",
+        "XGBoost",
+        "LightGBM",
+        "Chronos-2",
         "LangGraph",
-        "LSTM (PyTorch)",
+        "LangChain",
         "RAG",
         "ChromaDB",
-        "Ollama",
-        "OpenAI",
-        "Gemini",
+        "DuckDB",
+        "Ollama (Qwen2.5)",
+        "Langfuse",
         "WebSockets",
         "TCP/IP Sockets",
         "PostgreSQL",
@@ -97,7 +100,7 @@ export const DATA = {
       ],
       "points": [
         {
-          "t": "Architected an end-to-end IT-OT data pipeline for an engine test facility - ingesting high-frequency industrial sensor data over raw TCP/IP sockets and streaming it to live dashboards via WebSockets at sub-second latency.",
+          "t": "Built the ingestion and streaming layers of an end-to-end IT-OT data pipeline for a national aerospace manufacturer’s aero-engine test facility - ingesting ~140 sensor channels at 10 Hz (~1,400 readings/second) over raw TCP/IP sockets and streaming to live dashboards via WebSockets at sub-second latency.",
           "tags": [
             "industrial",
             "backend"
@@ -105,16 +108,24 @@ export const DATA = {
           "w": 10
         },
         {
-          "t": "Trained LSTM deep-learning models on engine sensor time-series for trend forecasting, anomaly detection, and predictive-maintenance insights during live test runs.",
+          "t": "Designed a per-sensor fault-detection model (XGBoost, one row per time window x channel) that, with an engine-level LightGBM model and engineer rules, catches 71-74% of injected faults on held-out runs at a 0.1% false-alarm level.",
           "tags": [
             "industrial",
-            "ml",
-            "dl"
+            "ml"
           ],
           "w": 10
         },
         {
-          "t": "Built a LangChain-based RAG assistant over test reports - designed the chunking strategy, prompt-to-template pipeline, Nomic/Gemini embeddings into a ChromaDB vector store, and a reranking stage serving LLMs via Ollama, OpenAI, and Gemini - enabling natural-language querying of historical test data and eliminating manual report lookups.",
+          "t": "Deployed it live beside a Chronos-2 sensor forecast: 83% alarm precision on real faults, false alarms cut from 2.9 to 1.4/hour (17.5 to 0/hour on the second test bed), and a stuck exhaust-temperature sensor flagged within ~40 s in a run replay.",
+          "tags": [
+            "industrial",
+            "ml",
+            "mlops"
+          ],
+          "w": 10
+        },
+        {
+          "t": "Built an offline hybrid Q&A assistant over test reports - a deterministic analytics engine answers numeric questions (the LLM never computes numbers) and agentic LangGraph RAG covers the rest: BM25 + ChromaDB hybrid search, cross-encoder reranking, NL-to-SQL on DuckDB, local Qwen2.5 on Ollama.",
           "tags": [
             "genai"
           ],
@@ -128,7 +139,32 @@ export const DATA = {
           "w": 10
         },
         {
-          "t": "Designed an event-driven publish-subscribe architecture that decoupled ingestion, processing, and streaming services, so new sensor types are added through configuration rather than code changes.",
+          "t": "Rebuilt the ML training corpus from the raw test archive - 1,913 run files across two engine test beds, 1,826 ingested with every skipped file accounted for - and benchmarked 40+ models (XGBoost, LightGBM, CatBoost, 30 deep architectures incl. LSTM, GRU, TCN and autoencoders, plus unsupervised detectors) with date-blocked validation.",
+          "tags": [
+            "industrial",
+            "ml",
+            "data"
+          ],
+          "w": 9
+        },
+        {
+          "t": "Established the RAG assistant’s release gate - 10 adversarial test rounds, ~1,200 unit tests, a 73-question golden set and a diff over 3,767 exact answers - lifting live pass rate from 81.6% to 99.1%; the final re-audit passed 2,604/2,604 live questions.",
+          "tags": [
+            "genai",
+            "mlops"
+          ],
+          "w": 9
+        },
+        {
+          "t": "Packaged the platform for offline deployment - wheel-based install, CUDA PyTorch on an on-premise GPU server, local Ollama models, checksum-pinned live models and a ~12 GB transfer kit - and verified each release by replaying recorded engine runs end to end (14/14 output checks equal).",
+          "tags": [
+            "mlops",
+            "industrial"
+          ],
+          "w": 9
+        },
+        {
+          "t": "Implemented an event-driven publish-subscribe architecture that decoupled ingestion, processing and streaming services, so new sensor types are added through configuration rather than code.",
           "tags": [
             "backend",
             "industrial"
@@ -136,12 +172,37 @@ export const DATA = {
           "w": 9
         },
         {
-          "t": "Optimized ingestion with asynchronous processing and multithreaded batched database writes, sustaining continuous high-volume sensor load without memory backpressure.",
+          "t": "Hardened the assistant against prompt injection and unsafe SQL - instructions planted in stored reports are detected (Unicode-normalised, fail-closed) and stripped before the LLM sees them; generated SQL runs read-only in an always-rolled-back transaction; added input validation and per-user rate limits.",
+          "tags": [
+            "genai",
+            "backend"
+          ],
+          "w": 8
+        },
+        {
+          "t": "Made LLM routing and SQL generation repeatable with JSON-schema structured output, temperature 0 and a fixed seed (route consistency from 46 to 48 of 48), replaced the LangChain wrapper with one direct Ollama client, and added self-hosted Langfuse tracing that runs without internet.",
+          "tags": [
+            "genai",
+            "mlops"
+          ],
+          "w": 8
+        },
+        {
+          "t": "Optimized ingestion with asynchronous processing and multithreaded batched database writes, sustaining continuous sensor load for a 30-day run without restart or memory backpressure.",
           "tags": [
             "backend",
             "industrial"
           ],
           "w": 8
+        },
+        {
+          "t": "Implemented the test-run lifecycle as a level-triggered state machine driven by the data-log flag in every telemetry record, with orphan-run recovery, on a PostgreSQL schema evolved through 90 idempotent migrations.",
+          "tags": [
+            "industrial",
+            "backend",
+            "data"
+          ],
+          "w": 7
         },
         {
           "t": "Modeled normalized PostgreSQL schemas and tuned SQL queries for fast retrieval of historical test runs, ensuring data integrity across ingestion and storage layers.",
@@ -172,6 +233,42 @@ export const DATA = {
             "frontend"
           ],
           "w": 4
+        },
+        {
+          "t": "Built live sensor-fault detection (XGBoost per-sensor + LightGBM engine model, Chronos-2 forecast): 71-74% of injected faults caught at a 0.1% false-alarm level, 83% alarm precision on real faults, false alarms cut from 2.9 to 1.4/hour.",
+          "tags": [
+            "industrial",
+            "ml"
+          ],
+          "w": 1
+        },
+        {
+          "t": "Modeled normalized PostgreSQL schemas (90 idempotent migrations) and implemented the test-run lifecycle as a level-triggered state machine driven by the data-log flag in every telemetry record, with orphan-run recovery.",
+          "tags": [
+            "backend",
+            "data"
+          ],
+          "w": 1
+        },
+        {
+          "t": "Ingested ~140 sensor channels at 10 Hz over raw TCP/IP from an aero-engine test facility, streaming to live dashboards via WebSockets at sub-second latency.",
+          "tags": [],
+          "w": 0
+        },
+        {
+          "t": "Hardened the assistant against prompt injection: planted report instructions are detected and stripped before the LLM; generated SQL runs read-only in an always-rolled-back transaction.",
+          "tags": [],
+          "w": 0
+        },
+        {
+          "t": "Packaged the platform for offline deployment (checksum-pinned models, ~12 GB kit) and verified each release by replaying recorded engine runs: 14/14 output checks equal.",
+          "tags": [],
+          "w": 0
+        },
+        {
+          "t": "Made LLM routing and SQL generation repeatable via JSON-schema output, temperature 0 and a fixed seed (route consistency 46 to 48 of 48).",
+          "tags": [],
+          "w": 0
         }
       ],
       "links": []
@@ -200,7 +297,7 @@ export const DATA = {
       ],
       "points": [
         {
-          "t": "Built a device management framework using object-oriented design - abstract base classes and interface layers - to abstract camera hardware, enabling drop-in integration of multiple camera vendors without backend changes.",
+          "t": "Built a device management framework using object-oriented design - abstract base classes and interface layers - to abstract camera hardware, enabling drop-in integration of 6 camera types (industrial, thermal and standard) without backend changes.",
           "tags": [
             "backend",
             "cv"
@@ -215,7 +312,7 @@ export const DATA = {
           "w": 7
         },
         {
-          "t": "Designed a dual-database layer - PostgreSQL for relational device records and MongoDB (NoSQL) for heterogeneous, schema-less device configurations - to handle structured and unstructured data efficiently.",
+          "t": "Implemented a dual-database layer - PostgreSQL for relational device records and MongoDB (NoSQL) for heterogeneous, schema-less device configurations - to handle structured and unstructured data efficiently.",
           "tags": [
             "backend",
             "data"
@@ -287,14 +384,14 @@ export const DATA = {
           "w": 9
         },
         {
-          "t": "Built a post-processing pipeline with Gaussian NMS and Weighted NMS to merge overlapping boxes and refine final detections.",
+          "t": "Built Gaussian and Weighted NMS post-processing to merge overlapping boxes and refine final detections.",
           "tags": [
             "cv"
           ],
           "w": 8
         },
         {
-          "t": "Developed visualization tooling with multi-model attribution and runtime performance statistics for debugging and fusion analysis.",
+          "t": "Built visualization tooling with multi-model attribution and runtime performance stats for fusion debugging.",
           "tags": [
             "cv"
           ],
@@ -336,7 +433,7 @@ export const DATA = {
       ],
       "points": [
         {
-          "t": "Designed a distributed microservices architecture on AWS separating ingestion, processing, and streaming layers for scalable multi-camera plus sensor pipelines.",
+          "t": "Built a distributed microservices architecture on AWS separating ingestion, processing and streaming layers for scalable multi-camera pipelines, processing synchronised 30 fps video alongside sensor streams.",
           "tags": [
             "backend",
             "mlops"
@@ -359,7 +456,7 @@ export const DATA = {
           "w": 8
         },
         {
-          "t": "Built a multi-format ingestion pipeline supporting heterogeneous camera systems with mixed inputs (video, CSV, binary sensor files).",
+          "t": "Built a multi-format ingestion pipeline for heterogeneous camera systems (video, CSV and binary sensor files).",
           "tags": [
             "backend",
             "cv"
@@ -526,7 +623,7 @@ export const DATA = {
       ],
       "points": [
         {
-          "t": "Built a horizontally-scalable model-serving platform - a stateless async FastAPI gateway, a Redis-Streams broker, and a pool of shared-nothing worker processes - that batches inference requests and streams results back over WebSockets to a live ops dashboard, solving the core serving problem of high throughput and low-latency real-time delivery.",
+          "t": "Built a horizontally-scalable model-serving platform - a stateless async FastAPI gateway, a Redis-Streams broker, and a pool of shared-nothing worker processes - that batches inference requests and streams results back over WebSockets to a live ops dashboard.",
           "tags": [
             "mlops",
             "backend"
@@ -534,21 +631,21 @@ export const DATA = {
           "w": 10
         },
         {
-          "t": "Shipped an agentic AI layer: an MCP agent server exposing platform tools to LLM agents (tool-use and API collaboration), streaming local-LLM chat (SSE), and a RAG pipeline with bi-encoder retrieval, cross-encoder reranking, and cited answers.",
+          "t": "Shipped an agentic AI layer: an MCP agent server exposing platform tools to LLM agents (tool use), streaming local-LLM chat (SSE), and a RAG pipeline with bi-encoder retrieval, cross-encoder reranking, and cited answers.",
           "tags": [
             "genai"
           ],
           "w": 10
         },
         {
-          "t": "Applied MLOps end to end - centralized config/contracts spine (pydantic-settings), custom Prometheus collector, OpenTelemetry tracing, structured logging, a Dockerized stack, Kubernetes manifests with KEDA queue-depth autoscaling, green GitHub Actions CI, and a live production deployment.",
+          "t": "Applied MLOps end to end - centralized config/contracts spine (pydantic-settings), custom Prometheus collector, OpenTelemetry tracing, structured logging, a Dockerized stack, Kubernetes manifests with KEDA queue-depth autoscaling, GitHub Actions CI, and a live demo on Render.",
           "tags": [
             "mlops"
           ],
           "w": 10
         },
         {
-          "t": "Built an LLM/RAG evaluation harness for the platform - a frozen 50-item golden set across seven buckets (including paraphrase and unanswerable traps), unit-tested Hit@k/MRR/groundedness scorers, a committed baseline, and a CI gate with a paired significance test that fails the build on retrieval regression.",
+          "t": "Created a RAG retrieval evaluation harness for the platform - a frozen 50-item golden set across seven buckets (including paraphrase and unanswerable traps), unit-tested Hit@k/MRR/groundedness scorers, Wilson confidence intervals, a committed baseline, and a CI gate that fails the build on retrieval regression.",
           "tags": [
             "genai",
             "mlops"
@@ -556,7 +653,7 @@ export const DATA = {
           "w": 9
         },
         {
-          "t": "Implemented dynamic request batching (size-or-timeout window) that amortizes per-call model overhead and keeps the GPU/CPU saturated - raising throughput under load while capping tail latency at the batch-wait window, with no manual tuning.",
+          "t": "Implemented dynamic request batching (size-or-timeout window, 32 jobs / 20 ms) that amortizes per-call model overhead while bounding the added queueing delay to the batch-wait window.",
           "tags": [
             "mlops",
             "backend"
@@ -572,7 +669,7 @@ export const DATA = {
           "w": 9
         },
         {
-          "t": "Guaranteed zero job loss using Redis Streams consumer groups with a publish-before-ack ordering - dead-worker jobs are reclaimed via XPENDING/XCLAIM (at-least-once delivery with idempotent, TTL-bounded result keys).",
+          "t": "Made job delivery at-least-once with Redis Streams consumer groups and publish-before-ack ordering - dead-worker jobs are reclaimed via XPENDING/XCLAIM, proven by a fault-injection test that kills a worker.",
           "tags": [
             "backend",
             "mlops"
@@ -580,20 +677,35 @@ export const DATA = {
           "w": 9
         },
         {
-          "t": "Scaled WebSocket result delivery to O(1) Redis connections via a single-connection PSUBSCRIBE result router, eliminating the connection-pool exhaustion that capped the naive design at ~120 concurrent clients.",
+          "t": "Scaled WebSocket result delivery to O(1) Redis connections via a single-connection PSUBSCRIBE result router, instead of one Redis subscription per client.",
           "tags": [
             "backend"
           ],
           "w": 8
         },
         {
-          "t": "Generalized the system with a config-driven, model-agnostic plugin registry serving 7 model types - YOLOv8 detection, Whisper transcription, ONNX/HuggingFace classification, and RAG question-answering.",
+          "t": "Generalized the system with a config-driven, model-agnostic plugin registry serving 7 model types - YOLOv8 detection, faster-whisper transcription, ONNX/HuggingFace classification, and RAG retrieval with cross-encoder reranking.",
           "tags": [
             "mlops",
             "cv",
             "genai"
           ],
           "w": 8
+        },
+        {
+          "t": "Built a horizontally-scalable model-serving platform: async FastAPI gateway, Redis-Streams broker and shared-nothing workers that batch inference and stream results over WebSockets.",
+          "tags": [],
+          "w": 0
+        },
+        {
+          "t": "Created a RAG retrieval evaluation harness: frozen 50-item golden set, Hit@k/MRR/groundedness scorers, Wilson confidence intervals and a CI gate that fails on retrieval regression.",
+          "tags": [],
+          "w": 0
+        },
+        {
+          "t": "Applied MLOps end to end: pydantic-settings config spine, Prometheus collector, OpenTelemetry tracing, Docker, Kubernetes + KEDA autoscaling manifests, GitHub Actions CI, live demo on Render.",
+          "tags": [],
+          "w": 0
         }
       ],
       "links": [
@@ -604,6 +716,138 @@ export const DATA = {
         {
           "text": "GitHub",
           "url": "https://github.com/SAGARCHRY0777/inferno"
+        }
+      ]
+    },
+    {
+      "name": "Anomaly Detection Lab - Multivariate Sensor Fault Detection from Scratch",
+      "qualifier": "",
+      "org": "Independent",
+      "role": "Personal system",
+      "dates": "",
+      "kind": "personal",
+      "tags": [
+        "industrial",
+        "ml",
+        "data"
+      ],
+      "stack": [
+        "Python",
+        "NumPy",
+        "SciPy",
+        "scikit-learn (reference tests)",
+        "pytest",
+        "GitHub Actions"
+      ],
+      "points": [
+        {
+          "t": "Implemented 14 multivariate sensor-anomaly detectors from scratch in NumPy - CUSUM/EWMA, PCA T2/SPE, Mahalanobis, Isolation Forest, LOF, autoencoder, matrix profile, PELT - with 26 tests checking the maths against scikit-learn and finite-difference gradients.",
+          "tags": [
+            "industrial",
+            "ml"
+          ],
+          "w": 10
+        },
+        {
+          "t": "Detected 82% of 40 injected faults on a simulated 6-sensor engine test bed at 1.14 false alarms per 10k samples, using lagged ridge virtual-sensor residuals thresholded on fault-free calibration runs.",
+          "tags": [
+            "industrial",
+            "ml"
+          ],
+          "w": 10
+        },
+        {
+          "t": "Showed representation beats algorithm: Isolation Forest event recall rose from 0% on raw sensors to 82% on virtual-sensor residuals, scored with event-level metrics instead of point-adjusted F1.",
+          "tags": [
+            "industrial",
+            "ml",
+            "data"
+          ],
+          "w": 9
+        },
+        {
+          "t": "Wrote 12 lessons on thresholds, extreme-value calibration and event-level evaluation, with a CI test that re-runs the benchmark and checks each lesson's results table against its output.",
+          "tags": [
+            "mlops",
+            "data"
+          ],
+          "w": 6
+        }
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "url": "https://github.com/SAGARCHRY0777/anomaly-detection-lab"
+        }
+      ]
+    },
+    {
+      "name": "LLM Fine-Tuning Lab - QLoRA on a Single 8 GB GPU",
+      "qualifier": "",
+      "org": "Independent",
+      "role": "Personal system",
+      "dates": "",
+      "kind": "personal",
+      "tags": [
+        "genai",
+        "dl",
+        "mlops"
+      ],
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Hugging Face Transformers",
+        "PEFT (LoRA/QLoRA)",
+        "TRL (SFTTrainer)",
+        "bitsandbytes (NF4)",
+        "Qwen2.5-3B-Instruct"
+      ],
+      "points": [
+        {
+          "t": "Fine-tuned Qwen2.5-3B with QLoRA (NF4 4-bit base, LoRA r=16 on attention + MLP) on an 8 GB laptop GPU, cutting held-out answer perplexity from 197 to 21.",
+          "tags": [
+            "genai",
+            "dl"
+          ],
+          "w": 10
+        },
+        {
+          "t": "Evaluated with perplexity, token F1, ROUGE-L, embedding cosine and a 14-item graded forgetting check, which exposed an arithmetic regression (17x24 = 388) that the task metrics missed.",
+          "tags": [
+            "genai",
+            "ml"
+          ],
+          "w": 9
+        },
+        {
+          "t": "Built a 413-pair Q&A dataset from 58 pages of four study handbooks - exact duplicate questions removed and split by page (8 pages held out), so validation pages are unseen.",
+          "tags": [
+            "data",
+            "genai"
+          ],
+          "w": 8
+        },
+        {
+          "t": "Caught a silent loss-masking bug: TRL's default supervised all 89 tokens instead of the 42 answer tokens, and prompt-inclusive perplexity scoring inflated it from 88.6 to 225.4.",
+          "tags": [
+            "genai",
+            "mlops"
+          ],
+          "w": 8
+        },
+        {
+          "t": "Benchmarked 4-bit quantization on the same card: NF4 cut model memory 2.8x versus bf16 (5.76 to 2.06 GB), and full QLoRA training peaked at 3.5 GB.",
+          "tags": [
+            "dl",
+            "mlops"
+          ],
+          "w": 7
+        }
+      ],
+      "links": [
+        {
+          "text": "GitHub",
+          "url": "https://github.com/SAGARCHRY0777/llm-finetune-lab"
         }
       ]
     },
@@ -619,25 +863,25 @@ export const DATA = {
         "ml"
       ],
       "stack": [
-        "React 18",
+        "React",
         "Vite",
         "JavaScript",
         "BM25",
-        "ColBERT MaxSim",
-        "cross-encoder reranking",
+        "ColBERT-style MaxSim",
         "Reciprocal Rank Fusion",
+        "node:test",
         "GitHub Actions"
       ],
       "points": [
         {
-          "t": "Built an interactive playground for the two stages that decide whether a RAG pipeline works - how documents are chunked, and how the right passages are found - with every score recomputed live from text the visitor pastes in.",
+          "t": "Built a client-side RAG playground: eight deep-linkable views recompute chunking (fixed, sentence, semantic, hierarchical) and retrieval scores live from text the visitor pastes, in an 86 kB gzipped bundle.",
           "tags": [
             "genai"
           ],
           "w": 10
         },
         {
-          "t": "Hand-implemented the retrieval maths rather than calling a library: BM25, bi-encoder cosine similarity, ColBERT late-interaction MaxSim, a cross-encoder scorer and Reciprocal Rank Fusion, covered by 12 unit tests.",
+          "t": "Hand-implemented BM25, ColBERT-style MaxSim late interaction and Reciprocal Rank Fusion over hashed character-trigram embeddings, plus a labelled heuristic cross-encoder stand-in, covered by 15 unit tests.",
           "tags": [
             "genai",
             "ml"
@@ -645,18 +889,19 @@ export const DATA = {
           "w": 10
         },
         {
-          "t": "Ships with no backend and no network calls - embeddings, scores and rankings are all computed in the browser, so the tool works offline and nothing a visitor types ever leaves their machine.",
-          "tags": [
-            "genai"
-          ],
-          "w": 8
-        },
-        {
-          "t": "Eight visualisations across four chunking strategies and four retrieval methods, each deep-linkable, in a 63 kB gzipped bundle with lint, unit tests and build gated in CI.",
+          "t": "Needs no backend: all scoring runs in the browser and pasted text stays in local storage, never sent to a server.",
           "tags": [
             "genai"
           ],
           "w": 7
+        },
+        {
+          "t": "Gated every push in GitHub Actions with ESLint, 24 unit tests (including WCAG-AA contrast checks across five themes) and a Vite build; GitHub Pages deploys only after they pass.",
+          "tags": [
+            "mlops",
+            "genai"
+          ],
+          "w": 6
         }
       ],
       "links": [
@@ -683,38 +928,43 @@ export const DATA = {
       ],
       "stack": [
         "Python",
+        "pytest",
+        "React",
+        "Vite",
+        "JavaScript",
         "Mermaid",
         "JSON scene files",
-        "SVG rendering",
+        "SVG generation",
         "GitHub Actions"
       ],
       "points": [
         {
-          "t": "Wrote a 123-page distributed-systems reference across 21 sections - load balancing, caching, replication, messaging, reliability, observability - built around when NOT to use a technique and what it costs.",
+          "t": "Wrote a 141-page system-design reference across 21 sections - load balancing, caching, replication, messaging, reliability, observability - with explicit when-not-to-use and trade-off sections.",
           "tags": [
             "backend"
           ],
           "w": 10
         },
         {
-          "t": "Treated the documentation as a build: diagrams are authored once as JSON scene files and rendered to committed SVG, so a diagram can never silently drift from the design it describes.",
+          "t": "Implemented circuit breaker, consistent hashing, segmented LRU and token-bucket rate limiter in Python with 110 tests; the hash ring remaps 19.8% of keys versus modulo's 80.2%.",
+          "tags": [
+            "backend"
+          ],
+          "w": 9
+        },
+        {
+          "t": "Built a docs-as-code CI: 17 GitHub Actions checks resolve links across 138 files, parse 346 Mermaid diagrams with the real parser and block drift in 7 generated documents.",
+          "tags": [
+            "mlops",
+            "backend"
+          ],
+          "w": 9
+        },
+        {
+          "t": "Generated 48 animated SVG architecture diagrams from 6 JSON scene files that also drive a React/Vite lab app; CI fails when a committed diagram drifts from its scene.",
           "tags": [
             "backend",
             "mlops"
-          ],
-          "w": 9
-        },
-        {
-          "t": "Gated every push with eight CI validators - relative-link resolution across 119 files, scene-schema validation, parse checks on 325 Mermaid diagrams, and drift checks on four generated documents.",
-          "tags": [
-            "mlops"
-          ],
-          "w": 9
-        },
-        {
-          "t": "Backed the theory with runnable implementations - circuit breaker, consistent hashing, LRU cache and rate limiter - so each pattern has working code next to the explanation.",
-          "tags": [
-            "backend"
           ],
           "w": 7
         }
@@ -727,82 +977,6 @@ export const DATA = {
         {
           "text": "GitHub",
           "url": "https://github.com/SAGARCHRY0777/system-design-lab"
-        }
-      ]
-    },
-    {
-      "name": "Four Technical Handbooks - 136 Pages With an Executable Layer",
-      "qualifier": "",
-      "org": "Independent",
-      "role": "Personal system",
-      "dates": "",
-      "kind": "personal",
-      "tags": [
-        "genai",
-        "backend",
-        "mlops"
-      ],
-      "stack": [
-        "Markdown",
-        "Node.js",
-        "Vanilla JS",
-        "Puppeteer",
-        "GitHub Actions",
-        "GitHub Pages"
-      ],
-      "points": [
-        {
-          "t": "Wrote and shipped four handbooks from one build - LLM systems (47 pages), DSA (41), system design (41) and git (7) - each topic written at three depths and from the seats that have to live with the decision, not just the engineer who picks it.",
-          "tags": [
-            "genai",
-            "backend"
-          ],
-          "w": 10
-        },
-        {
-          "t": "Gave every page an executable layer rather than a diagram: 136 simulations that step a mechanism forward in time, and 42 in-browser labs that run the real algorithm on text you paste - BPE merges, BM25 scoring, Cohen's kappa, M/M/1 queueing, speculative-decoding draft length.",
-          "tags": [
-            "genai",
-            "ml"
-          ],
-          "w": 10
-        },
-        {
-          "t": "Gated the interactive layer in CI, because a build that renders is not a build that works: every simulation is stepped through all its frames in a headless browser and every lab's controls are moved and asserted to change the output, so a dead control fails the build instead of reaching a reader.",
-          "tags": [
-            "mlops"
-          ],
-          "w": 9
-        },
-        {
-          "t": "Pinned the arithmetic too - 139 facts across all 42 labs, each expected value recomputed independently in the test rather than copied from the page, which caught a reasoning-budget lab whose metric always advised spending less and a roofline lab computing for a GPU that does not exist.",
-          "tags": [
-            "mlops",
-            "ml"
-          ],
-          "w": 9
-        }
-      ],
-      "links": [
-        {
-          "text": "LLM Handbook",
-          "url": "https://sagarchry0777.github.io/llm-handbook/"
-        },
-        {
-          "text": "DSA Handbook",
-          "url": "https://sagarchry0777.github.io/dsa-handbook/"
-        },
-        {
-          "text": "System Design Handbook",
-          "url": "https://sagarchry0777.github.io/system-design-handbook/"
-        },
-        {
-          "text": "Git Handbook",
-          "url": "https://sagarchry0777.github.io/git-handbook/"
-        },
-        {
-          "text": "GitHub",
-          "url": "https://github.com/SAGARCHRY0777/llm-handbook"
         }
       ]
     },
@@ -902,20 +1076,19 @@ export const DATA = {
         "LangChain",
         "LangGraph",
         "RAG",
-        "agentic AI (tool-use agents",
-        "MCP)",
+        "agentic AI (tool-use agents, MCP)",
         "chunking strategies",
         "prompt engineering",
         "prompt-to-template design",
-        "rerankers",
+        "cross-encoder rerankers",
+        "hybrid BM25 + vector retrieval",
+        "NL-to-SQL",
         "vector search (ChromaDB)",
-        "LLM & embedding APIs (OpenAI",
-        "Gemini",
-        "Ollama",
-        "Nomic)",
-        "LLM/RAG evaluation (golden sets",
-        "frozen baselines",
-        "CI regression gates)"
+        "LLM & embedding APIs (OpenAI, Ollama, Nomic)",
+        "LLM/RAG evaluation (golden sets, frozen baselines, CI regression gates)",
+        "LLM tracing (Langfuse)",
+        "prompt-injection defence",
+        "LLM fine-tuning (QLoRA / LoRA with PEFT + TRL, NF4 quantization)"
       ]
     },
     {
@@ -924,11 +1097,9 @@ export const DATA = {
       "items": [
         "classification",
         "regression",
-        "time-series forecasting (LSTM",
-        "ARIMA)",
-        "ensembles (XGBoost",
-        "LightGBM",
-        "AdaBoost)",
+        "anomaly & fault detection",
+        "time-series forecasting (LSTM, TCN, ARIMA, Chronos-2)",
+        "ensembles (XGBoost, LightGBM, CatBoost, AdaBoost)",
         "feature engineering",
         "data cleaning & pre-processing",
         "SMOTE",
@@ -945,9 +1116,7 @@ export const DATA = {
       "items": [
         "PyTorch",
         "TensorFlow/Keras",
-        "CNNs (YOLO",
-        "Detectron2",
-        "ZoeDepth)",
+        "CNNs (YOLO, Detectron2, ZoeDepth)",
         "LSTM/RNN time-series models",
         "BERT/Transformers",
         "transfer learning",
@@ -969,7 +1138,8 @@ export const DATA = {
         "ONNX Runtime model serving",
         "structured logging",
         "monitoring",
-        "crash-recovery design"
+        "crash-recovery design",
+        "air-gapped/offline deployment"
       ]
     },
     {
@@ -999,6 +1169,7 @@ export const DATA = {
         "NoSQL (MongoDB)",
         "MySQL",
         "ChromaDB",
+        "DuckDB",
         "AWS",
         "Linux",
         "Git"
@@ -1058,7 +1229,7 @@ export const DATA = {
   ],
   "facts": [
     {
-      "t": "Architected an end-to-end IT-OT data pipeline for an engine test facility - ingesting high-frequency industrial sensor data over raw TCP/IP sockets and streaming it to live dashboards via WebSockets at sub-second latency.",
+      "t": "Built the ingestion and streaming layers of an end-to-end IT-OT data pipeline for a national aerospace manufacturer’s aero-engine test facility - ingesting ~140 sensor channels at 10 Hz (~1,400 readings/second) over raw TCP/IP sockets and streaming to live dashboards via WebSockets at sub-second latency.",
       "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
       "tags": [
         "backend",
@@ -1068,18 +1239,28 @@ export const DATA = {
       ]
     },
     {
-      "t": "Trained LSTM deep-learning models on engine sensor time-series for trend forecasting, anomaly detection, and predictive-maintenance insights during live test runs.",
+      "t": "Designed a per-sensor fault-detection model (XGBoost, one row per time window x channel) that, with an engine-level LightGBM model and engineer rules, catches 71-74% of injected faults on held-out runs at a 0.1% false-alarm level.",
       "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
       "tags": [
         "backend",
-        "dl",
         "genai",
         "industrial",
         "ml"
       ]
     },
     {
-      "t": "Built a LangChain-based RAG assistant over test reports - designed the chunking strategy, prompt-to-template pipeline, Nomic/Gemini embeddings into a ChromaDB vector store, and a reranking stage serving LLMs via Ollama, OpenAI, and Gemini - enabling natural-language querying of historical test data and eliminating manual report lookups.",
+      "t": "Deployed it live beside a Chronos-2 sensor forecast: 83% alarm precision on real faults, false alarms cut from 2.9 to 1.4/hour (17.5 to 0/hour on the second test bed), and a stuck exhaust-temperature sensor flagged within ~40 s in a run replay.",
+      "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
+      "tags": [
+        "backend",
+        "genai",
+        "industrial",
+        "ml",
+        "mlops"
+      ]
+    },
+    {
+      "t": "Built an offline hybrid Q&A assistant over test reports - a deterministic analytics engine answers numeric questions (the LLM never computes numbers) and agentic LangGraph RAG covers the rest: BM25 + ChromaDB hybrid search, cross-encoder reranking, NL-to-SQL on DuckDB, local Qwen2.5 on Ollama.",
       "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
       "tags": [
         "backend",
@@ -1099,7 +1280,40 @@ export const DATA = {
       ]
     },
     {
-      "t": "Designed an event-driven publish-subscribe architecture that decoupled ingestion, processing, and streaming services, so new sensor types are added through configuration rather than code changes.",
+      "t": "Rebuilt the ML training corpus from the raw test archive - 1,913 run files across two engine test beds, 1,826 ingested with every skipped file accounted for - and benchmarked 40+ models (XGBoost, LightGBM, CatBoost, 30 deep architectures incl. LSTM, GRU, TCN and autoencoders, plus unsupervised detectors) with date-blocked validation.",
+      "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
+      "tags": [
+        "backend",
+        "data",
+        "genai",
+        "industrial",
+        "ml"
+      ]
+    },
+    {
+      "t": "Established the RAG assistant’s release gate - 10 adversarial test rounds, ~1,200 unit tests, a 73-question golden set and a diff over 3,767 exact answers - lifting live pass rate from 81.6% to 99.1%; the final re-audit passed 2,604/2,604 live questions.",
+      "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
+      "tags": [
+        "backend",
+        "genai",
+        "industrial",
+        "ml",
+        "mlops"
+      ]
+    },
+    {
+      "t": "Packaged the platform for offline deployment - wheel-based install, CUDA PyTorch on an on-premise GPU server, local Ollama models, checksum-pinned live models and a ~12 GB transfer kit - and verified each release by replaying recorded engine runs end to end (14/14 output checks equal).",
+      "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
+      "tags": [
+        "backend",
+        "genai",
+        "industrial",
+        "ml",
+        "mlops"
+      ]
+    },
+    {
+      "t": "Implemented an event-driven publish-subscribe architecture that decoupled ingestion, processing and streaming services, so new sensor types are added through configuration rather than code.",
       "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
       "tags": [
         "backend",
@@ -1109,10 +1323,42 @@ export const DATA = {
       ]
     },
     {
-      "t": "Optimized ingestion with asynchronous processing and multithreaded batched database writes, sustaining continuous high-volume sensor load without memory backpressure.",
+      "t": "Hardened the assistant against prompt injection and unsafe SQL - instructions planted in stored reports are detected (Unicode-normalised, fail-closed) and stripped before the LLM sees them; generated SQL runs read-only in an always-rolled-back transaction; added input validation and per-user rate limits.",
       "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
       "tags": [
         "backend",
+        "genai",
+        "industrial",
+        "ml"
+      ]
+    },
+    {
+      "t": "Made LLM routing and SQL generation repeatable with JSON-schema structured output, temperature 0 and a fixed seed (route consistency from 46 to 48 of 48), replaced the LangChain wrapper with one direct Ollama client, and added self-hosted Langfuse tracing that runs without internet.",
+      "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
+      "tags": [
+        "backend",
+        "genai",
+        "industrial",
+        "ml",
+        "mlops"
+      ]
+    },
+    {
+      "t": "Optimized ingestion with asynchronous processing and multithreaded batched database writes, sustaining continuous sensor load for a 30-day run without restart or memory backpressure.",
+      "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
+      "tags": [
+        "backend",
+        "genai",
+        "industrial",
+        "ml"
+      ]
+    },
+    {
+      "t": "Implemented the test-run lifecycle as a level-triggered state machine driven by the data-log flag in every telemetry record, with orphan-run recovery, on a PostgreSQL schema evolved through 90 idempotent migrations.",
+      "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
+      "tags": [
+        "backend",
+        "data",
         "genai",
         "industrial",
         "ml"
@@ -1162,7 +1408,68 @@ export const DATA = {
       ]
     },
     {
-      "t": "Built a device management framework using object-oriented design - abstract base classes and interface layers - to abstract camera hardware, enabling drop-in integration of multiple camera vendors without backend changes.",
+      "t": "Built live sensor-fault detection (XGBoost per-sensor + LightGBM engine model, Chronos-2 forecast): 71-74% of injected faults caught at a 0.1% false-alarm level, 83% alarm precision on real faults, false alarms cut from 2.9 to 1.4/hour.",
+      "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
+      "tags": [
+        "backend",
+        "genai",
+        "industrial",
+        "ml"
+      ]
+    },
+    {
+      "t": "Modeled normalized PostgreSQL schemas (90 idempotent migrations) and implemented the test-run lifecycle as a level-triggered state machine driven by the data-log flag in every telemetry record, with orphan-run recovery.",
+      "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
+      "tags": [
+        "backend",
+        "data",
+        "genai",
+        "industrial",
+        "ml"
+      ]
+    },
+    {
+      "t": "Ingested ~140 sensor channels at 10 Hz over raw TCP/IP from an aero-engine test facility, streaming to live dashboards via WebSockets at sub-second latency.",
+      "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
+      "tags": [
+        "backend",
+        "genai",
+        "industrial",
+        "ml"
+      ]
+    },
+    {
+      "t": "Hardened the assistant against prompt injection: planted report instructions are detected and stripped before the LLM; generated SQL runs read-only in an always-rolled-back transaction.",
+      "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
+      "tags": [
+        "backend",
+        "genai",
+        "industrial",
+        "ml"
+      ]
+    },
+    {
+      "t": "Packaged the platform for offline deployment (checksum-pinned models, ~12 GB kit) and verified each release by replaying recorded engine runs: 14/14 output checks equal.",
+      "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
+      "tags": [
+        "backend",
+        "genai",
+        "industrial",
+        "ml"
+      ]
+    },
+    {
+      "t": "Made LLM routing and SQL generation repeatable via JSON-schema output, temperature 0 and a fixed seed (route consistency 46 to 48 of 48).",
+      "src": "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
+      "tags": [
+        "backend",
+        "genai",
+        "industrial",
+        "ml"
+      ]
+    },
+    {
+      "t": "Built a device management framework using object-oriented design - abstract base classes and interface layers - to abstract camera hardware, enabling drop-in integration of 6 camera types (industrial, thermal and standard) without backend changes.",
       "src": "Multi-Vendor Camera Device Management Framework",
       "tags": [
         "backend",
@@ -1180,7 +1487,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Designed a dual-database layer - PostgreSQL for relational device records and MongoDB (NoSQL) for heterogeneous, schema-less device configurations - to handle structured and unstructured data efficiently.",
+      "t": "Implemented a dual-database layer - PostgreSQL for relational device records and MongoDB (NoSQL) for heterogeneous, schema-less device configurations - to handle structured and unstructured data efficiently.",
       "src": "Multi-Vendor Camera Device Management Framework",
       "tags": [
         "backend",
@@ -1233,7 +1540,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Built a post-processing pipeline with Gaussian NMS and Weighted NMS to merge overlapping boxes and refine final detections.",
+      "t": "Built Gaussian and Weighted NMS post-processing to merge overlapping boxes and refine final detections.",
       "src": "3D Object Detection via LiDAR-Camera Sensor Fusion (KITTI)",
       "tags": [
         "cv",
@@ -1241,7 +1548,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Developed visualization tooling with multi-model attribution and runtime performance statistics for debugging and fusion analysis.",
+      "t": "Built visualization tooling with multi-model attribution and runtime performance stats for fusion debugging.",
       "src": "3D Object Detection via LiDAR-Camera Sensor Fusion (KITTI)",
       "tags": [
         "cv",
@@ -1258,7 +1565,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Designed a distributed microservices architecture on AWS separating ingestion, processing, and streaming layers for scalable multi-camera plus sensor pipelines.",
+      "t": "Built a distributed microservices architecture on AWS separating ingestion, processing and streaming layers for scalable multi-camera pipelines, processing synchronised 30 fps video alongside sensor streams.",
       "src": "Distributed Multi-Sensor Video Analytics Platform",
       "tags": [
         "backend",
@@ -1286,7 +1593,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Built a multi-format ingestion pipeline supporting heterogeneous camera systems with mixed inputs (video, CSV, binary sensor files).",
+      "t": "Built a multi-format ingestion pipeline for heterogeneous camera systems (video, CSV and binary sensor files).",
       "src": "Distributed Multi-Sensor Video Analytics Platform",
       "tags": [
         "backend",
@@ -1371,7 +1678,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Built a horizontally-scalable model-serving platform - a stateless async FastAPI gateway, a Redis-Streams broker, and a pool of shared-nothing worker processes - that batches inference requests and streams results back over WebSockets to a live ops dashboard, solving the core serving problem of high throughput and low-latency real-time delivery.",
+      "t": "Built a horizontally-scalable model-serving platform - a stateless async FastAPI gateway, a Redis-Streams broker, and a pool of shared-nothing worker processes - that batches inference requests and streams results back over WebSockets to a live ops dashboard.",
       "src": "Inferno - Distributed ML Inference & Agentic AI Platform",
       "tags": [
         "backend",
@@ -1380,7 +1687,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Shipped an agentic AI layer: an MCP agent server exposing platform tools to LLM agents (tool-use and API collaboration), streaming local-LLM chat (SSE), and a RAG pipeline with bi-encoder retrieval, cross-encoder reranking, and cited answers.",
+      "t": "Shipped an agentic AI layer: an MCP agent server exposing platform tools to LLM agents (tool use), streaming local-LLM chat (SSE), and a RAG pipeline with bi-encoder retrieval, cross-encoder reranking, and cited answers.",
       "src": "Inferno - Distributed ML Inference & Agentic AI Platform",
       "tags": [
         "backend",
@@ -1389,7 +1696,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Applied MLOps end to end - centralized config/contracts spine (pydantic-settings), custom Prometheus collector, OpenTelemetry tracing, structured logging, a Dockerized stack, Kubernetes manifests with KEDA queue-depth autoscaling, green GitHub Actions CI, and a live production deployment.",
+      "t": "Applied MLOps end to end - centralized config/contracts spine (pydantic-settings), custom Prometheus collector, OpenTelemetry tracing, structured logging, a Dockerized stack, Kubernetes manifests with KEDA queue-depth autoscaling, GitHub Actions CI, and a live demo on Render.",
       "src": "Inferno - Distributed ML Inference & Agentic AI Platform",
       "tags": [
         "backend",
@@ -1398,7 +1705,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Built an LLM/RAG evaluation harness for the platform - a frozen 50-item golden set across seven buckets (including paraphrase and unanswerable traps), unit-tested Hit@k/MRR/groundedness scorers, a committed baseline, and a CI gate with a paired significance test that fails the build on retrieval regression.",
+      "t": "Created a RAG retrieval evaluation harness for the platform - a frozen 50-item golden set across seven buckets (including paraphrase and unanswerable traps), unit-tested Hit@k/MRR/groundedness scorers, Wilson confidence intervals, a committed baseline, and a CI gate that fails the build on retrieval regression.",
       "src": "Inferno - Distributed ML Inference & Agentic AI Platform",
       "tags": [
         "backend",
@@ -1407,7 +1714,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Implemented dynamic request batching (size-or-timeout window) that amortizes per-call model overhead and keeps the GPU/CPU saturated - raising throughput under load while capping tail latency at the batch-wait window, with no manual tuning.",
+      "t": "Implemented dynamic request batching (size-or-timeout window, 32 jobs / 20 ms) that amortizes per-call model overhead while bounding the added queueing delay to the batch-wait window.",
       "src": "Inferno - Distributed ML Inference & Agentic AI Platform",
       "tags": [
         "backend",
@@ -1425,7 +1732,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Guaranteed zero job loss using Redis Streams consumer groups with a publish-before-ack ordering - dead-worker jobs are reclaimed via XPENDING/XCLAIM (at-least-once delivery with idempotent, TTL-bounded result keys).",
+      "t": "Made job delivery at-least-once with Redis Streams consumer groups and publish-before-ack ordering - dead-worker jobs are reclaimed via XPENDING/XCLAIM, proven by a fault-injection test that kills a worker.",
       "src": "Inferno - Distributed ML Inference & Agentic AI Platform",
       "tags": [
         "backend",
@@ -1434,7 +1741,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Scaled WebSocket result delivery to O(1) Redis connections via a single-connection PSUBSCRIBE result router, eliminating the connection-pool exhaustion that capped the naive design at ~120 concurrent clients.",
+      "t": "Scaled WebSocket result delivery to O(1) Redis connections via a single-connection PSUBSCRIBE result router, instead of one Redis subscription per client.",
       "src": "Inferno - Distributed ML Inference & Agentic AI Platform",
       "tags": [
         "backend",
@@ -1443,7 +1750,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Generalized the system with a config-driven, model-agnostic plugin registry serving 7 model types - YOLOv8 detection, Whisper transcription, ONNX/HuggingFace classification, and RAG question-answering.",
+      "t": "Generalized the system with a config-driven, model-agnostic plugin registry serving 7 model types - YOLOv8 detection, faster-whisper transcription, ONNX/HuggingFace classification, and RAG retrieval with cross-encoder reranking.",
       "src": "Inferno - Distributed ML Inference & Agentic AI Platform",
       "tags": [
         "backend",
@@ -1453,7 +1760,118 @@ export const DATA = {
       ]
     },
     {
-      "t": "Built an interactive playground for the two stages that decide whether a RAG pipeline works - how documents are chunked, and how the right passages are found - with every score recomputed live from text the visitor pastes in.",
+      "t": "Built a horizontally-scalable model-serving platform: async FastAPI gateway, Redis-Streams broker and shared-nothing workers that batch inference and stream results over WebSockets.",
+      "src": "Inferno - Distributed ML Inference & Agentic AI Platform",
+      "tags": [
+        "backend",
+        "genai",
+        "mlops"
+      ]
+    },
+    {
+      "t": "Created a RAG retrieval evaluation harness: frozen 50-item golden set, Hit@k/MRR/groundedness scorers, Wilson confidence intervals and a CI gate that fails on retrieval regression.",
+      "src": "Inferno - Distributed ML Inference & Agentic AI Platform",
+      "tags": [
+        "backend",
+        "genai",
+        "mlops"
+      ]
+    },
+    {
+      "t": "Applied MLOps end to end: pydantic-settings config spine, Prometheus collector, OpenTelemetry tracing, Docker, Kubernetes + KEDA autoscaling manifests, GitHub Actions CI, live demo on Render.",
+      "src": "Inferno - Distributed ML Inference & Agentic AI Platform",
+      "tags": [
+        "backend",
+        "genai",
+        "mlops"
+      ]
+    },
+    {
+      "t": "Implemented 14 multivariate sensor-anomaly detectors from scratch in NumPy - CUSUM/EWMA, PCA T2/SPE, Mahalanobis, Isolation Forest, LOF, autoencoder, matrix profile, PELT - with 26 tests checking the maths against scikit-learn and finite-difference gradients.",
+      "src": "Anomaly Detection Lab - Multivariate Sensor Fault Detection from Scratch",
+      "tags": [
+        "data",
+        "industrial",
+        "ml"
+      ]
+    },
+    {
+      "t": "Detected 82% of 40 injected faults on a simulated 6-sensor engine test bed at 1.14 false alarms per 10k samples, using lagged ridge virtual-sensor residuals thresholded on fault-free calibration runs.",
+      "src": "Anomaly Detection Lab - Multivariate Sensor Fault Detection from Scratch",
+      "tags": [
+        "data",
+        "industrial",
+        "ml"
+      ]
+    },
+    {
+      "t": "Showed representation beats algorithm: Isolation Forest event recall rose from 0% on raw sensors to 82% on virtual-sensor residuals, scored with event-level metrics instead of point-adjusted F1.",
+      "src": "Anomaly Detection Lab - Multivariate Sensor Fault Detection from Scratch",
+      "tags": [
+        "data",
+        "industrial",
+        "ml"
+      ]
+    },
+    {
+      "t": "Wrote 12 lessons on thresholds, extreme-value calibration and event-level evaluation, with a CI test that re-runs the benchmark and checks each lesson's results table against its output.",
+      "src": "Anomaly Detection Lab - Multivariate Sensor Fault Detection from Scratch",
+      "tags": [
+        "data",
+        "industrial",
+        "ml",
+        "mlops"
+      ]
+    },
+    {
+      "t": "Fine-tuned Qwen2.5-3B with QLoRA (NF4 4-bit base, LoRA r=16 on attention + MLP) on an 8 GB laptop GPU, cutting held-out answer perplexity from 197 to 21.",
+      "src": "LLM Fine-Tuning Lab - QLoRA on a Single 8 GB GPU",
+      "tags": [
+        "dl",
+        "genai",
+        "mlops"
+      ]
+    },
+    {
+      "t": "Evaluated with perplexity, token F1, ROUGE-L, embedding cosine and a 14-item graded forgetting check, which exposed an arithmetic regression (17x24 = 388) that the task metrics missed.",
+      "src": "LLM Fine-Tuning Lab - QLoRA on a Single 8 GB GPU",
+      "tags": [
+        "dl",
+        "genai",
+        "ml",
+        "mlops"
+      ]
+    },
+    {
+      "t": "Built a 413-pair Q&A dataset from 58 pages of four study handbooks - exact duplicate questions removed and split by page (8 pages held out), so validation pages are unseen.",
+      "src": "LLM Fine-Tuning Lab - QLoRA on a Single 8 GB GPU",
+      "tags": [
+        "data",
+        "dl",
+        "genai",
+        "mlops"
+      ]
+    },
+    {
+      "t": "Caught a silent loss-masking bug: TRL's default supervised all 89 tokens instead of the 42 answer tokens, and prompt-inclusive perplexity scoring inflated it from 88.6 to 225.4.",
+      "src": "LLM Fine-Tuning Lab - QLoRA on a Single 8 GB GPU",
+      "tags": [
+        "dl",
+        "genai",
+        "mlops"
+      ]
+    },
+    {
+      "t": "Benchmarked 4-bit quantization on the same card: NF4 cut model memory 2.8x versus bf16 (5.76 to 2.06 GB), and full QLoRA training peaked at 3.5 GB.",
+      "src": "LLM Fine-Tuning Lab - QLoRA on a Single 8 GB GPU",
+      "tags": [
+        "dl",
+        "genai",
+        "mlops"
+      ]
+    },
+    {
+      "t": "Built a client-side RAG playground: eight deep-linkable views recompute chunking (fixed, sentence, semantic, hierarchical) and retrieval scores live from text the visitor pastes, in an 86 kB gzipped bundle.",
       "src": "RAG Visualizer - Retrieval Internals, Computed Live in the Browser",
       "tags": [
         "genai",
@@ -1461,7 +1879,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Hand-implemented the retrieval maths rather than calling a library: BM25, bi-encoder cosine similarity, ColBERT late-interaction MaxSim, a cross-encoder scorer and Reciprocal Rank Fusion, covered by 12 unit tests.",
+      "t": "Hand-implemented BM25, ColBERT-style MaxSim late interaction and Reciprocal Rank Fusion over hashed character-trigram embeddings, plus a labelled heuristic cross-encoder stand-in, covered by 15 unit tests.",
       "src": "RAG Visualizer - Retrieval Internals, Computed Live in the Browser",
       "tags": [
         "genai",
@@ -1469,7 +1887,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Ships with no backend and no network calls - embeddings, scores and rankings are all computed in the browser, so the tool works offline and nothing a visitor types ever leaves their machine.",
+      "t": "Needs no backend: all scoring runs in the browser and pasted text stays in local storage, never sent to a server.",
       "src": "RAG Visualizer - Retrieval Internals, Computed Live in the Browser",
       "tags": [
         "genai",
@@ -1477,15 +1895,16 @@ export const DATA = {
       ]
     },
     {
-      "t": "Eight visualisations across four chunking strategies and four retrieval methods, each deep-linkable, in a 63 kB gzipped bundle with lint, unit tests and build gated in CI.",
+      "t": "Gated every push in GitHub Actions with ESLint, 24 unit tests (including WCAG-AA contrast checks across five themes) and a Vite build; GitHub Pages deploys only after they pass.",
       "src": "RAG Visualizer - Retrieval Internals, Computed Live in the Browser",
       "tags": [
         "genai",
-        "ml"
+        "ml",
+        "mlops"
       ]
     },
     {
-      "t": "Wrote a 123-page distributed-systems reference across 21 sections - load balancing, caching, replication, messaging, reliability, observability - built around when NOT to use a technique and what it costs.",
+      "t": "Wrote a 141-page system-design reference across 21 sections - load balancing, caching, replication, messaging, reliability, observability - with explicit when-not-to-use and trade-off sections.",
       "src": "System Design Lab - A CI-Validated Distributed Systems Reference",
       "tags": [
         "backend",
@@ -1493,7 +1912,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Treated the documentation as a build: diagrams are authored once as JSON scene files and rendered to committed SVG, so a diagram can never silently drift from the design it describes.",
+      "t": "Implemented circuit breaker, consistent hashing, segmented LRU and token-bucket rate limiter in Python with 110 tests; the hash ring remaps 19.8% of keys versus modulo's 80.2%.",
       "src": "System Design Lab - A CI-Validated Distributed Systems Reference",
       "tags": [
         "backend",
@@ -1501,7 +1920,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Gated every push with eight CI validators - relative-link resolution across 119 files, scene-schema validation, parse checks on 325 Mermaid diagrams, and drift checks on four generated documents.",
+      "t": "Built a docs-as-code CI: 17 GitHub Actions checks resolve links across 138 files, parse 346 Mermaid diagrams with the real parser and block drift in 7 generated documents.",
       "src": "System Design Lab - A CI-Validated Distributed Systems Reference",
       "tags": [
         "backend",
@@ -1509,7 +1928,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Backed the theory with runnable implementations - circuit breaker, consistent hashing, LRU cache and rate limiter - so each pattern has working code next to the explanation.",
+      "t": "Generated 48 animated SVG architecture diagrams from 6 JSON scene files that also drive a React/Vite lab app; CI fails when a committed diagram drifts from its scene.",
       "src": "System Design Lab - A CI-Validated Distributed Systems Reference",
       "tags": [
         "backend",
@@ -1560,42 +1979,42 @@ export const DATA = {
       ]
     },
     {
-      "t": "AI Engineer specializing in industrial and manufacturing AI. Builds end-to-end IT-OT data pipelines that ingest high-frequency plant sensor data in real time, trains deep-learning models (PyTorch, TensorFlow, CNNs, LSTM time-series, LiDAR-camera sensor fusion), and applies Generative AI - RAG (LangChain), agentic workflows (LangGraph, MCP), chunking strategies, prompt engineering, and prompt-to-template design - to turn operational data into business decisions. Ships to production with MLOps practices: Docker, Kubernetes with autoscaling, CI/CD, and full observability. Strong foundation in Python, PostgreSQL (SQL) and NoSQL databases, distributed systems, and scalable event-driven architectures.",
+      "t": "AI Engineer building production ML and GenAI systems for a national aerospace manufacturer’s engine test facility: real-time telemetry ingestion (~140 sensor channels at 10 Hz), live sensor-fault detection (83% alarm precision on real faults) and an offline hybrid RAG assistant that passed 2,604/2,604 live audit questions. Trains deep-learning and gradient-boosted models (PyTorch, CNNs, LSTM/TCN time-series, XGBoost, LightGBM, LiDAR-camera sensor fusion) and applies Generative AI - RAG, agentic workflows (LangGraph, LangChain), evaluation gates and prompt-injection defence. Ships with Docker and CI/CD on a strong base of Python, PostgreSQL/NoSQL, distributed systems and event-driven architecture, and built Inferno, a personal inference platform with MCP agents, Kubernetes autoscaling and full observability.",
       "src": "positioning · master",
       "tags": [
         "master"
       ]
     },
     {
-      "t": "AI Engineer specializing in industrial and manufacturing AI (Industry 4.0 / IIoT). Architects end-to-end IT-OT data pipelines that ingest high-frequency plant and engine sensor data over raw TCP/IP in real time, and trains deep-learning time-series models (LSTM, PyTorch) for trend forecasting, anomaly detection and predictive maintenance on live test runs. Designs event-driven publish-subscribe architectures that decouple ingestion, processing and streaming so new sensor types are added by configuration, not code. Applies Generative AI - RAG over technical test reports and agentic natural-language-to-SQL workflows - to put operational data directly in the hands of plant engineers. Ships to production with Docker, Kubernetes autoscaling, CI/CD and full observability.",
+      "t": "AI Engineer specializing in industrial and manufacturing AI (Industry 4.0 / IIoT). Architects end-to-end IT-OT data pipelines that ingest high-frequency plant and engine sensor data over raw TCP/IP in real time, and builds sensor-fault detection and forecasting models (XGBoost, LightGBM, PyTorch, Chronos-2) that run live on engine tests - 83% alarm precision on real faults, false alarms cut from 2.9 to 1.4/hour. Designs event-driven publish-subscribe architectures that decouple ingestion, processing and streaming so new sensor types are added by configuration, not code. Applies Generative AI - RAG over technical test reports and agentic natural-language-to-SQL workflows - to put operational data directly in the hands of plant engineers. Ships to production with Docker and CI/CD, and built Inferno, a personal inference platform with Kubernetes autoscaling and full observability.",
       "src": "positioning · industrial",
       "tags": [
         "industrial"
       ]
     },
     {
-      "t": "AI Engineer specializing in Generative AI and agentic systems. Builds production RAG pipelines end to end - chunking strategy, embedding selection (Nomic, Gemini), ChromaDB vector stores, cross-encoder reranking and prompt-to-template design - and stateful multi-step agents with LangGraph and MCP that route between tools for natural-language-to-SQL and automated report generation. Serves LLMs across Ollama, OpenAI and Gemini behind a streaming FastAPI layer. Backs it with real deep-learning depth (PyTorch, LSTM, CNNs, BERT) and production MLOps: Docker, Kubernetes with KEDA autoscaling, CI/CD, Prometheus and OpenTelemetry observability.",
+      "t": "AI Engineer specializing in Generative AI and agentic systems. Builds production RAG pipelines end to end - chunking strategy, embedding selection (Nomic), ChromaDB vector stores, cross-encoder reranking and prompt-to-template design - and stateful multi-step LangGraph agents that route between tools for natural-language-to-SQL and automated report generation. Serves local and OpenAI-compatible LLMs (Ollama, Qwen2.5) behind a streaming FastAPI layer, gated by evaluation - the production assistant passed 2,604/2,604 live audit questions. Backs it with deep-learning depth (PyTorch, LSTM, CNNs, BERT), Docker and CI/CD, and built Inferno, a personal inference platform with an MCP agent server, Kubernetes with KEDA autoscaling, Prometheus and OpenTelemetry.",
       "src": "positioning · genai",
       "tags": [
         "genai"
       ]
     },
     {
-      "t": "Computer Vision / Perception Engineer with production deep-learning experience across autonomous-driving and ADAS systems. Built multi-modal 3D object detection fusing LiDAR point clouds (SFA3D) with CNN-based camera detections (YOLOv8) using confidence-weighted IoU association - 92.44% / 80.23% AP (easy / hard) on the KITTI benchmark - including LiDAR-to-camera extrinsic calibration via RANSAC/PROSAC and Gaussian/Weighted NMS post-processing. Shipped a production driver foot-monitoring ADAS system combining segmentation, keypoint and object detection with ZoeDepth monocular depth inference. Strong PyTorch, OpenCV and Open3D foundation, with the MLOps skills (Docker, Kubernetes, ONNX Runtime, CI/CD) to take models from benchmark to production.",
+      "t": "Computer Vision / Perception Engineer with production deep-learning experience across autonomous-driving and ADAS systems. Built multi-modal 3D object detection fusing LiDAR point clouds (SFA3D) with CNN-based camera detections (YOLOv8) using confidence-weighted IoU association - 92.44% / 80.23% AP (easy / hard) on the KITTI benchmark - including LiDAR-to-camera extrinsic calibration via RANSAC/PROSAC and Gaussian/Weighted NMS post-processing. Shipped a production driver foot-monitoring ADAS system combining segmentation, keypoint and object detection with ZoeDepth monocular depth inference. Strong PyTorch, OpenCV and Open3D foundation, with Docker and CI/CD to take models from benchmark to production, and built Inferno, a personal inference platform serving ONNX Runtime models on Kubernetes.",
       "src": "positioning · cv",
       "tags": [
         "cv"
       ]
     },
     {
-      "t": "ML Platform / MLOps Engineer who builds the infrastructure that serves models at scale. Designed and shipped a horizontally-scalable inference platform - stateless async FastAPI gateway, Redis-Streams broker, shared-nothing worker pool - with dynamic request batching, backpressure with hysteresis, at-least-once delivery via consumer-group reclaim, and O(1) WebSocket result routing that lifted a 120-client ceiling. Runs it on Kubernetes with KEDA queue-depth autoscaling, GitHub Actions CI, Prometheus metrics, OpenTelemetry tracing and ONNX Runtime serving. Backed by real modelling depth in PyTorch (LSTM, CNNs) and production Python/Go distributed-systems experience.",
+      "t": "ML Platform / MLOps Engineer who builds the infrastructure that serves models at scale. Designed and shipped a horizontally-scalable inference platform - stateless async FastAPI gateway, Redis-Streams broker, shared-nothing worker pool - with dynamic request batching, backpressure with hysteresis, at-least-once delivery via consumer-group reclaim, and O(1) WebSocket result routing that lifted a 120-client ceiling. Runs it on Kubernetes with KEDA queue-depth autoscaling, GitHub Actions CI, Prometheus metrics, OpenTelemetry tracing and ONNX Runtime serving. Also ships offline production ML for an aerospace engine test facility (checksum-pinned models, replay-verified releases), backed by PyTorch, XGBoost/LightGBM and Python/Go distributed-systems experience.",
       "src": "positioning · mlops",
       "tags": [
         "mlops"
       ]
     },
     {
-      "t": "Backend Engineer building distributed, event-driven systems in Python and Go. Architected real-time data pipelines ingesting high-frequency sensor streams over raw TCP/IP sockets and delivering them to clients over WebSockets at sub-second latency, with asynchronous processing and multithreaded batched writes that sustain continuous high-volume load. Designs microservice and publish-subscribe architectures, models normalized PostgreSQL schemas alongside NoSQL stores, and secures APIs with JWT and role-based access control. Ships with Docker, Kubernetes, CI/CD and full observability - plus applied ML and GenAI experience for teams building AI-backed products.",
+      "t": "Backend Engineer building distributed, event-driven systems in Python and Go. Architected real-time data pipelines ingesting high-frequency sensor streams over raw TCP/IP sockets and delivering them to clients over WebSockets at sub-second latency, with asynchronous processing and multithreaded batched writes that sustain continuous high-volume load. Designs microservice and publish-subscribe architectures, models normalized PostgreSQL schemas alongside NoSQL stores, and secures APIs with JWT and role-based access control. Ships with Docker and CI/CD, and built Inferno, a personal inference platform on Kubernetes with full observability - plus applied ML and GenAI experience for teams building AI-backed products.",
       "src": "positioning · backend",
       "tags": [
         "backend"
@@ -1637,7 +2056,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Neural Networks and Deep Learning - DeepLearning.AI, May 2024  ·  OpenCV Bootcamp - OpenCV University, Apr 2025 (Grade: 100%)",
+      "t": "Neural Networks and Deep Learning - DeepLearning.AI, May 2024  ·  OpenCV Bootcamp - OpenCV University, Apr 2025",
       "src": "recognition",
       "tags": [
         "achievement"
@@ -1672,7 +2091,7 @@ export const DATA = {
       ]
     },
     {
-      "t": "Total Experience: 1 year 4 months (Apr 2025 - present, incl. 7-month internship converted to full-time)",
+      "t": "Total Experience: 1 year 8 months (Apr 2025 - present, incl. 7-month internship converted to full-time)",
       "src": "availability",
       "tags": [
         "logistics"
@@ -1706,49 +2125,87 @@ export const DATA = {
       "Generative AI & Agentic",
       "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
     ],
-    "agentic ai (tool-use agents": [
+    "agentic ai": [
       "Generative AI & Agentic"
     ],
-    "mcp)": [
+    "tool-use agents": [
       "Generative AI & Agentic"
+    ],
+    "mcp": [
+      "Generative AI & Agentic",
+      "Inferno - Distributed ML Inference & Agentic AI Platform"
     ],
     "chunking strategies": [
       "Generative AI & Agentic"
     ],
     "prompt engineering": [
-      "Generative AI & Agentic",
-      "positioning · master"
+      "Generative AI & Agentic"
     ],
     "prompt-to-template design": [
       "Generative AI & Agentic"
     ],
-    "rerankers": [
+    "cross-encoder rerankers": [
+      "Generative AI & Agentic"
+    ],
+    "hybrid bm25 + vector retrieval": [
+      "Generative AI & Agentic"
+    ],
+    "nl-to-sql": [
       "Generative AI & Agentic"
     ],
     "vector search": [
       "Generative AI & Agentic"
     ],
-    "llm & embedding apis (openai": [
+    "chromadb": [
+      "Generative AI & Agentic",
+      "Databases & Cloud",
+      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
+    ],
+    "llm & embedding apis": [
       "Generative AI & Agentic"
     ],
-    "gemini": [
-      "Generative AI & Agentic",
-      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
+    "openai": [
+      "Generative AI & Agentic"
     ],
     "ollama": [
       "Generative AI & Agentic",
       "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
     ],
-    "nomic)": [
+    "nomic": [
       "Generative AI & Agentic"
     ],
-    "llm/rag evaluation (golden sets": [
+    "llm/rag evaluation": [
+      "Generative AI & Agentic"
+    ],
+    "golden sets": [
       "Generative AI & Agentic"
     ],
     "frozen baselines": [
       "Generative AI & Agentic"
     ],
-    "ci regression gates)": [
+    "ci regression gates": [
+      "Generative AI & Agentic"
+    ],
+    "llm tracing": [
+      "Generative AI & Agentic"
+    ],
+    "langfuse": [
+      "Generative AI & Agentic",
+      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
+    ],
+    "prompt-injection defence": [
+      "Generative AI & Agentic"
+    ],
+    "llm fine-tuning": [
+      "Generative AI & Agentic"
+    ],
+    "qlora": [
+      "Generative AI & Agentic"
+    ],
+    "lora with peft + trl": [
+      "Generative AI & Agentic"
+    ],
+    "nf4 quantization": [
       "Generative AI & Agentic"
     ],
     "classification": [
@@ -1757,21 +2214,45 @@ export const DATA = {
     "regression": [
       "Machine Learning"
     ],
-    "time-series forecasting (lstm": [
+    "anomaly & fault detection": [
       "Machine Learning"
     ],
-    "arima)": [
+    "time-series forecasting": [
       "Machine Learning"
     ],
-    "ensembles (xgboost": [
+    "lstm": [
       "Machine Learning"
+    ],
+    "tcn": [
+      "Machine Learning"
+    ],
+    "arima": [
+      "Machine Learning",
+      "Sales Trend Analysis & Time-Series Forecasting"
+    ],
+    "chronos-2": [
+      "Machine Learning",
+      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
+    ],
+    "ensembles": [
+      "Machine Learning"
+    ],
+    "xgboost": [
+      "Machine Learning",
+      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
+      "Customer Churn Prediction"
     ],
     "lightgbm": [
       "Machine Learning",
+      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
       "Customer Churn Prediction"
     ],
-    "adaboost)": [
+    "catboost": [
       "Machine Learning"
+    ],
+    "adaboost": [
+      "Machine Learning",
+      "Customer Churn Prediction"
     ],
     "feature engineering": [
       "Machine Learning"
@@ -1790,6 +2271,7 @@ export const DATA = {
     "scikit-learn": [
       "Machine Learning",
       "Sales Trend Analysis & Time-Series Forecasting",
+      "Anomaly Detection Lab - Multivariate Sensor Fault Detection from Scratch",
       "Disaster Tweet Classification",
       "Customer Churn Prediction"
     ],
@@ -1801,7 +2283,8 @@ export const DATA = {
     "numpy": [
       "Machine Learning",
       "3D Object Detection via LiDAR-Camera Sensor Fusion (KITTI)",
-      "Sales Trend Analysis & Time-Series Forecasting"
+      "Sales Trend Analysis & Time-Series Forecasting",
+      "Anomaly Detection Lab - Multivariate Sensor Fault Detection from Scratch"
     ],
     "statsmodels": [
       "Machine Learning",
@@ -1809,23 +2292,29 @@ export const DATA = {
     ],
     "pytorch": [
       "Deep Learning",
+      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
       "3D Object Detection via LiDAR-Camera Sensor Fusion (KITTI)",
       "Foot Monitoring System (ADAS)",
-      "Inferno - Distributed ML Inference & Agentic AI Platform"
+      "Inferno - Distributed ML Inference & Agentic AI Platform",
+      "LLM Fine-Tuning Lab - QLoRA on a Single 8 GB GPU"
     ],
     "tensorflow/keras": [
       "Deep Learning",
       "Disaster Tweet Classification"
     ],
-    "cnns (yolo": [
+    "cnns": [
+      "Deep Learning"
+    ],
+    "yolo": [
       "Deep Learning"
     ],
     "detectron2": [
       "Deep Learning",
       "Foot Monitoring System (ADAS)"
     ],
-    "zoedepth)": [
-      "Deep Learning"
+    "zoedepth": [
+      "Deep Learning",
+      "Foot Monitoring System (ADAS)"
     ],
     "lstm/rnn time-series models": [
       "Deep Learning"
@@ -1868,6 +2357,13 @@ export const DATA = {
       "MLOps & Deployment",
       "Multi-Vendor Camera Device Management Framework"
     ],
+    "github actions": [
+      "MLOps & Deployment",
+      "Inferno - Distributed ML Inference & Agentic AI Platform",
+      "Anomaly Detection Lab - Multivariate Sensor Fault Detection from Scratch",
+      "RAG Visualizer - Retrieval Internals, Computed Live in the Browser",
+      "System Design Lab - A CI-Validated Distributed Systems Reference"
+    ],
     "prometheus": [
       "MLOps & Deployment",
       "Inferno - Distributed ML Inference & Agentic AI Platform"
@@ -1888,6 +2384,9 @@ export const DATA = {
     "crash-recovery design": [
       "MLOps & Deployment"
     ],
+    "air-gapped/offline deployment": [
+      "MLOps & Deployment"
+    ],
     "python": [
       "Backend & Data Pipelines",
       "Real-Time Engine Test-Bed Monitoring & Telemetry Platform",
@@ -1897,6 +2396,8 @@ export const DATA = {
       "Foot Monitoring System (ADAS)",
       "Sales Trend Analysis & Time-Series Forecasting",
       "Inferno - Distributed ML Inference & Agentic AI Platform",
+      "Anomaly Detection Lab - Multivariate Sensor Fault Detection from Scratch",
+      "LLM Fine-Tuning Lab - QLoRA on a Single 8 GB GPU",
       "System Design Lab - A CI-Validated Distributed Systems Reference",
       "Disaster Tweet Classification",
       "Customer Churn Prediction"
@@ -1959,13 +2460,20 @@ export const DATA = {
       "Distributed Multi-Sensor Video Analytics Platform",
       "Foot Monitoring System (ADAS)"
     ],
+    "sql": [
+      "Databases & Cloud"
+    ],
     "nosql": [
       "Databases & Cloud"
+    ],
+    "mongodb": [
+      "Databases & Cloud",
+      "Multi-Vendor Camera Device Management Framework"
     ],
     "mysql": [
       "Databases & Cloud"
     ],
-    "chromadb": [
+    "duckdb": [
       "Databases & Cloud",
       "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
     ],
@@ -2020,19 +2528,12 @@ export const DATA = {
     "computer networks": [
       "Core CS"
     ],
-    "lstm": [
-      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
-    ],
-    "openai": [
-      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
-    ],
-    "mongodb": [
-      "Multi-Vendor Camera Device Management Framework"
-    ],
     "react": [
       "Multi-Vendor Camera Device Management Framework",
       "Foot Monitoring System (ADAS)",
-      "Inferno - Distributed ML Inference & Agentic AI Platform"
+      "Inferno - Distributed ML Inference & Agentic AI Platform",
+      "RAG Visualizer - Retrieval Internals, Computed Live in the Browser",
+      "System Design Lab - A CI-Validated Distributed Systems Reference"
     ],
     "oop design patterns": [
       "Multi-Vendor Camera Device Management Framework"
@@ -2053,12 +2554,6 @@ export const DATA = {
     "yolov11": [
       "Foot Monitoring System (ADAS)"
     ],
-    "zoedepth": [
-      "Foot Monitoring System (ADAS)"
-    ],
-    "arima": [
-      "Sales Trend Analysis & Time-Series Forecasting"
-    ],
     "matplotlib": [
       "Sales Trend Analysis & Time-Series Forecasting"
     ],
@@ -2077,36 +2572,49 @@ export const DATA = {
     "sentence-transformers": [
       "Inferno - Distributed ML Inference & Agentic AI Platform"
     ],
-    "mcp": [
-      "Inferno - Distributed ML Inference & Agentic AI Platform"
-    ],
     "keda": [
       "Inferno - Distributed ML Inference & Agentic AI Platform"
     ],
-    "github actions": [
-      "Inferno - Distributed ML Inference & Agentic AI Platform",
+    "scipy": [
+      "Anomaly Detection Lab - Multivariate Sensor Fault Detection from Scratch"
+    ],
+    "pytest": [
+      "Anomaly Detection Lab - Multivariate Sensor Fault Detection from Scratch",
+      "System Design Lab - A CI-Validated Distributed Systems Reference"
+    ],
+    "hugging face transformers": [
+      "LLM Fine-Tuning Lab - QLoRA on a Single 8 GB GPU"
+    ],
+    "peft": [
+      "LLM Fine-Tuning Lab - QLoRA on a Single 8 GB GPU"
+    ],
+    "trl": [
+      "LLM Fine-Tuning Lab - QLoRA on a Single 8 GB GPU"
+    ],
+    "bitsandbytes": [
+      "LLM Fine-Tuning Lab - QLoRA on a Single 8 GB GPU"
+    ],
+    "qwen2.5-3b-instruct": [
+      "LLM Fine-Tuning Lab - QLoRA on a Single 8 GB GPU"
+    ],
+    "vite": [
       "RAG Visualizer - Retrieval Internals, Computed Live in the Browser",
       "System Design Lab - A CI-Validated Distributed Systems Reference"
     ],
-    "react 18": [
-      "RAG Visualizer - Retrieval Internals, Computed Live in the Browser"
-    ],
-    "vite": [
-      "RAG Visualizer - Retrieval Internals, Computed Live in the Browser"
-    ],
     "javascript": [
-      "RAG Visualizer - Retrieval Internals, Computed Live in the Browser"
+      "RAG Visualizer - Retrieval Internals, Computed Live in the Browser",
+      "System Design Lab - A CI-Validated Distributed Systems Reference"
     ],
     "bm25": [
       "RAG Visualizer - Retrieval Internals, Computed Live in the Browser"
     ],
-    "colbert maxsim": [
-      "RAG Visualizer - Retrieval Internals, Computed Live in the Browser"
-    ],
-    "cross-encoder reranking": [
+    "colbert-style maxsim": [
       "RAG Visualizer - Retrieval Internals, Computed Live in the Browser"
     ],
     "reciprocal rank fusion": [
+      "RAG Visualizer - Retrieval Internals, Computed Live in the Browser"
+    ],
+    "node:test": [
       "RAG Visualizer - Retrieval Internals, Computed Live in the Browser"
     ],
     "mermaid": [
@@ -2115,7 +2623,7 @@ export const DATA = {
     "json scene files": [
       "System Design Lab - A CI-Validated Distributed Systems Reference"
     ],
-    "svg rendering": [
+    "svg generation": [
       "System Design Lab - A CI-Validated Distributed Systems Reference"
     ],
     "nltk": [
@@ -2127,23 +2635,11 @@ export const DATA = {
     "tf-idf": [
       "Disaster Tweet Classification"
     ],
-    "xgboost": [
-      "Customer Churn Prediction"
-    ],
-    "adaboost": [
-      "Customer Churn Prediction"
-    ],
-    "anomaly detection": [
-      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
-    ],
-    "predictive maintenance": [
-      "positioning · industrial"
-    ],
     "time-series": [
-      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
+      "Sales Trend Analysis & Time-Series Forecasting"
     ],
     "forecasting": [
-      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
+      "Sales Trend Analysis & Time-Series Forecasting"
     ],
     "sensor fusion": [
       "positioning · master"
@@ -2170,7 +2666,7 @@ export const DATA = {
       "System Design Lab - A CI-Validated Distributed Systems Reference"
     ],
     "chunking": [
-      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
+      "RAG Visualizer - Retrieval Internals, Computed Live in the Browser"
     ],
     "reranking": [
       "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
@@ -2215,16 +2711,16 @@ export const DATA = {
       "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
     ],
     "telemetry": [
-      "Inferno - Distributed ML Inference & Agentic AI Platform"
+      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
     ],
     "tcp/ip": [
       "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
     ],
     "vector store": [
-      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
+      "positioning · genai"
     ],
     "embeddings": [
-      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
+      "RAG Visualizer - Retrieval Internals, Computed Live in the Browser"
     ],
     "agentic": [
       "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
@@ -2248,10 +2744,10 @@ export const DATA = {
       "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
     ],
     "industrial": [
-      "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
+      "Multi-Vendor Camera Device Management Framework"
     ],
     "manufacturing": [
-      "positioning · master"
+      "positioning · industrial"
     ],
     "sensor": [
       "Real-Time Engine Test-Bed Monitoring & Telemetry Platform"
@@ -2286,20 +2782,19 @@ export const DATA = {
     "iot": "industrial",
     "industry 4.0": "industrial",
     "computer vision": "opencv",
-    "cv": "opencv",
     "object detection": "yolo",
     "deep learning": "pytorch",
     "neural network": "pytorch",
     "mlops": "docker",
     "model serving": "onnx runtime",
     "microservice": "microservices",
-    "rest": "rest apis",
+    "restful": "rest apis",
     "api": "rest apis",
     "sql": "postgresql",
     "postgres": "postgresql",
     "nosql": "mongodb",
     "aws": "aws",
-    "cloud": "aws",
+    "golang": "go",
     "pub/sub": "event-driven pub-sub",
     "pubsub": "event-driven pub-sub",
     "kafka": "",
@@ -2313,7 +2808,7 @@ export const DATA = {
     "Machine Learning Specialization - Stanford / DeepLearning.AI (Coursera), Dec 2023",
     "Supervised ML: Regression and Classification  ·  Advanced Learning Algorithms - Stanford / DeepLearning.AI, Nov 2023",
     "Unsupervised Learning, Recommenders, Reinforcement Learning  ·  Improving Deep Neural Networks - DeepLearning.AI, Dec 2023",
-    "Neural Networks and Deep Learning - DeepLearning.AI, May 2024  ·  OpenCV Bootcamp - OpenCV University, Apr 2025 (Grade: 100%)"
+    "Neural Networks and Deep Learning - DeepLearning.AI, May 2024  ·  OpenCV Bootcamp - OpenCV University, Apr 2025"
   ],
   "history": [
     {
