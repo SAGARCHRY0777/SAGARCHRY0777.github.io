@@ -71,7 +71,7 @@ GitHub Pages straight from `main` at the repository root.
 ├── START_SITE.bat             local preview on :5173
 ├── scripts/                   not served; tooling only
 │   ├── generate_data.py       profile.json -> js/data.js
-│   ├── smoke_test.mjs         scores two JDs, runs six retrieval queries
+│   ├── smoke_test.mjs         asserts the JD matcher and retrieval; exits 1 on a failure
 │   ├── fft_test.mjs           the spectrum analyser's maths
 │   ├── archive_test.mjs       swinging-door compression bounds
 │   ├── score_jd.mjs           JD scoring from the command line

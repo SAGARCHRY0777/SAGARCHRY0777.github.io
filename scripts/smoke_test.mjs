@@ -1,3 +1,8 @@
+// Asserts the JD matcher and the retrieval console on fixed inputs.
+//   node scripts/smoke_test.mjs        exit 0 = every check passed, 1 = one failed
+// Imports the real modules, so a change to match.js, query.js or a
+// regenerated data.js is what gets tested.
+
 // minimal DOM stub so the pure logic can be exercised in node
 const mq = { matches: false, addEventListener() {} };
 globalThis.window = { matchMedia: () => mq, addEventListener() {}, innerWidth: 1440, innerHeight: 900, scrollY: 0 };
@@ -25,23 +30,42 @@ Industry 4.0 IIoT predictive maintenance. RAG over maintenance reports a plus.`;
 const JD_CLOUD = `Data Engineer. Azure Databricks, Spark, Snowflake, dbt, Terraform, Scala,
 Airflow, Power BI. Build lakehouse pipelines on GCP and Azure.`;
 
-for (const [name, jd] of [['industrial', JD_IND], ['cloud-data (should score low)', JD_CLOUD]]) {
-  const r = scoreJD(jd);
+const ind = scoreJD(JD_IND);
+const cloud = scoreJD(JD_CLOUD);
+for (const [name, r] of [['industrial', ind], ['cloud-data', cloud]]) {
   console.log(`\n-- ${name}`);
   console.log('   score   :', r.score);
   console.log('   variant :', r.variant);
-  console.log('   hits    :', r.hits.slice(0, 12).map(h => h[0]).join(', '));
+  console.log('   hits    :', r.hits.map(h => h[0]).join(', '));
   console.log('   gaps    :', r.gaps.join(', ') || '(none)');
 }
 
-console.log('\n-- retrieval');
-for (const q of ['What has he built with LangGraph?', 'how does he handle backpressure',
-                 'lidar camera fusion accuracy', 'what is his notice period',
-                 'do you know Kubernetes autoscaling', 'what about quantum computing']) {
-  const hits = retrieve(q, 1);
-  console.log(`   "${q}"\n      -> ${hits.length ? hits[0].doc.src + ' :: ' + hits[0].doc.t.slice(0, 90) : 'NO ANSWER (correct if out of scope)'}`);
-}
+const hitNames = (r) => r.hits.map(([t]) => t);
+const have = new Set(Object.keys(DATA.vocab).map((k) => k.toLowerCase().replace(/-/g, ' ')));
+const top = (q) => retrieve(q, 1)[0];
 
-console.log('\n-- retrieval ranking detail: "how does he handle backpressure"');
-retrieve('how does he handle backpressure', 4).forEach((h, i) =>
-  console.log(`   ${i + 1}. ${h.score.toFixed(3)} exact=${h.exact} rare=${h.rarest.toFixed(2)}  ${h.doc.t.slice(0, 70)}`));
+const checks = [
+  ['industrial JD picks the industrial resume', ind.variant === 'industrial'],
+  ['industrial JD scores as a strong match', ind.score >= 75],
+  ['industrial JD matches python, kubernetes, anomaly detection, time series',
+    ['python', 'kubernetes', 'anomaly detection', 'time series'].every((t) => hitNames(ind).includes(t))],
+  ['industrial JD names kafka, opc ua, mqtt as gaps',
+    ['kafka', 'opc ua', 'mqtt'].every((t) => ind.gaps.includes(t))],
+  ['cloud-data JD scores as a poor match', cloud.score < 25],
+  ['cloud-data JD falls back to the master resume', cloud.variant === 'master'],
+  ['no gap is a term he has', [...ind.gaps, ...cloud.gaps].every((g) => !have.has(g))],
+  ['too little text is not scored', scoreJD('Python engineer') === null],
+  ['retrieval: LangGraph question finds a LangGraph bullet', /LangGraph/.test(top('What has he built with LangGraph?')?.doc.t)],
+  ['retrieval: backpressure question finds the backpressure bullet', /backpressure/i.test(top('how does he handle backpressure')?.doc.t)],
+  ['retrieval: lidar question finds the fusion project', /LiDAR/.test(top('lidar camera fusion accuracy')?.doc.src)],
+  ['retrieval: notice period comes from availability', top('what is his notice period')?.doc.src === 'availability'],
+  ['retrieval: out-of-scope question gets no answer', retrieve('what about quantum computing', 1).length === 0],
+];
+
+console.log('');
+let ok = true;
+for (const [what, pass] of checks) {
+  console.log(`  ${pass ? 'PASS' : 'FAIL'}  ${what}`);
+  if (!pass) ok = false;
+}
+process.exit(ok ? 0 : 1);
