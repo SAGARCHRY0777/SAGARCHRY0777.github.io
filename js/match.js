@@ -95,6 +95,9 @@ const ALIASES = new Map(
   Object.entries(DATA.aliases || {}).map(([a, r]) => [norm(a), r ? norm(r) : ''])
 );
 const TECH = new Set(LEXICON.map(norm));
+// each bullet's weight and own tags; a fact also carries its system's tags,
+// so on its own it cannot say which bullets are really about a domain
+const POINT = new Map(DATA.systems.flatMap((s) => s.points.map((p) => [p.t, p])));
 
 /**
  * Does `text` contain `term` as a whole phrase? Its plural counts ("PLCs",
@@ -159,9 +162,15 @@ export function scoreJD(raw) {
   const depth = clamp(h / 14);
   const score = Math.round(clamp(coverage * 0.72 + depth * 0.28) * 100);
 
-  // ---- 5. evidence: real bullets that share the JD's domain -------------- #
+  // ---- 5. evidence: his strongest bullets in the JD's domain ------------- #
+  // by weight, then bullets tagged with the domain themselves before ones
+  // that only inherit it from their system
+  const tag = variant === 'master' ? 'industrial' : variant;
+  const weight = (f) => POINT.get(f.t)?.w ?? 0;
+  const own = (f) => (POINT.get(f.t)?.tags.includes(tag) ? 1 : 0);
   const evidence = DATA.facts
-    .filter((f) => f.tags.includes(variant === 'master' ? 'industrial' : variant))
+    .filter((f) => f.tags.includes(tag))
+    .sort((a, b) => weight(b) - weight(a) || own(b) - own(a))
     .slice(0, 3)
     .map((f) => f.t);
 

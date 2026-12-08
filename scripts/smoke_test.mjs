@@ -45,6 +45,15 @@ Knowledge of load testing, schema design and monitoring.`);
 // these hold once js/data.js is regenerated from scripts/generate_data.py
 const regen = !('golang' in (DATA.aliases || {}));
 
+// evidence is his strongest bullets that are themselves about the domain
+const genai = scoreJD(`AI Engineer, generative AI. Build RAG and agentic LLM systems with
+LangChain and LangGraph, embeddings, vector search and prompt engineering.`);
+const cv = scoreJD(`Computer vision engineer: object detection and segmentation on camera
+and LiDAR images with YOLO, for ADAS perception.`);
+const POINT = new Map(DATA.systems.flatMap((s) => s.points.map((p) => [p.t, p])));
+const ownEvidence = (r) => r.evidence.length === 3 &&
+  r.evidence.every((t) => POINT.get(t)?.tags.includes(r.variant));
+
 const ind = scoreJD(JD_IND);
 const forms = scoreJD(JD_FORMS);
 const cloud = scoreJD(JD_CLOUD);
@@ -87,6 +96,12 @@ const checks = [
     !['load', 'schema', 'monitoring'].some((t) => hitNames(traps).includes(t))],
   ['a term inside a longer profile phrase is a hit, not a gap',
     scoreJD('Perception engineer for LiDAR-camera sensor fusion on vehicles.').gaps.length === 0],
+  ['genai evidence: bullets tagged genai themselves, not just their system',
+    genai.variant === 'genai' && ownEvidence(genai)],
+  ['cv evidence: bullets tagged cv themselves, not just their system',
+    cv.variant === 'cv' && ownEvidence(cv)],
+  ['evidence is ordered by bullet weight',
+    [ind, genai, cv].every((r) => r.evidence.every((t, i) => !i || POINT.get(r.evidence[i - 1]).w >= POINT.get(t).w))],
   ['too little text is not scored', scoreJD('Python engineer') === null],
   ['retrieval: LangGraph question finds a LangGraph bullet', /LangGraph/.test(top('What has he built with LangGraph?')?.doc.t)],
   ['retrieval: backpressure question finds the backpressure bullet', /backpressure/i.test(top('how does he handle backpressure')?.doc.t)],
