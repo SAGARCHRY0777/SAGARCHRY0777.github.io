@@ -180,19 +180,17 @@ export function initHeroGL(canvas) {
   }, { passive: true });
 
   const soft = reduced();
+  // a hidden tab is read live from document.hidden, never stored in `visible`:
+  // no intersection change arrives to set it back when the tab returns
   let visible = true;
   new IntersectionObserver(([e]) => { visible = e.isIntersecting; })
     .observe(canvas);
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) visible = false;
-  });
 
   const start = performance.now();
   let last = 0;
 
   onTick((now) => {
-    if (!visible && !document.hidden) return;
-    if (document.hidden) return;
+    if (!visible || document.hidden) return;
     if (now - last < 1000 / 40) return;      // 40fps is plenty for a field this soft
     last = now;
 
