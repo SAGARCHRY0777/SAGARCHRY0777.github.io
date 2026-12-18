@@ -1,0 +1,13 @@
+{
+  "name": "Sagar Chaudhary — Industrial AI Engineer",
+  "short_name": "Sagar Chaudhary",
+  "description": "AI engineer building IT-OT pipelines, sensor-fault detection models and RAG systems for industrial plant and engine test-bed data. Bengaluru, India.",
+  "lang": "en",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0908",
+  "theme_color": "#0A0908",
+  "icons": [
+    { "src": "assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

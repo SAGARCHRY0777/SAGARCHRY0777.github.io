@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.replace("no-js","js");</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sagar Chaudhary — Industrial AI Engineer</title>
+<meta name="description" content="AI engineer building IT-OT pipelines, sensor-fault detection models and RAG systems for industrial plant and engine test-bed data. Bengaluru, India.">
+<meta name="author" content="Sagar Chaudhary">
+<meta name="theme-color" content="#0A0908" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#EDEAE3" media="(prefers-color-scheme: light)">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sagar Chaudhary — Industrial AI Engineer">
+<meta property="og:description" content="Signal to decision: IT-OT pipelines, LSTM anomaly detection, RAG over technical reports, model serving at scale.">
+<meta property="og:image" content="https://sagarchry0777.github.io/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://sagarchry0777.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="canonical" href="https://sagarchry0777.github.io/">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="site.webmanifest">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap">
+
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/themes.css">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/instruments.css">
+<link rel="stylesheet" href="css/motion.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sagar Chaudhary",
+  "jobTitle": "AI Engineer",
+  "email": "mailto:sagar16ch07@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN" },
+  "alumniOf": "Bangalore Institute of Technology",
+  "worksFor": { "@type": "Organization", "name": "Deevia Software" },
+  "sameAs": [
+    "https://www.linkedin.com/in/sagar-chaudhary777/",
+    "https://github.com/SAGARCHRY0777"
+  ],
+  "knowsAbout": ["Industrial AI", "IT-OT data pipelines", "Sensor fault detection",
+    "Time-series anomaly detection", "Retrieval-augmented generation", "MLOps", "Computer vision"]
+}
+</script>
+</head>
+
+<body>
+<a class="skip" href="#ident">Skip to content</a>
+
+<!-- ======================================================================
+     BOOT SEQUENCE
+     ====================================================================== -->
+<div class="boot">
+  <span class="boot__panel boot__panel--t" aria-hidden="true"></span>
+  <span class="boot__panel boot__panel--b" aria-hidden="true"></span>
+  <div class="boot__core">
+    <span class="boot__n" aria-hidden="true">000</span>
+    <p class="boot__log" role="status" aria-live="polite"><b>01</b> / 05 &nbsp; link established</p>
+  </div>
+  <span class="boot__rule" aria-hidden="true"><i></i></span>
+</div>
+
+<span class="cur" aria-hidden="true"></span>
+<span class="cur-ring" aria-hidden="true"></span>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ======================================================================
+     INSTRUMENT RAIL
+     ====================================================================== -->
+<aside class="rail" aria-hidden="true">
+  <span class="rail__mark"></span>
+  <span class="rail__code" data-rail-code><b>SEC.01</b> &nbsp;/&nbsp; IDENT</span>
+  <span class="rail__ticks"></span>
+  <span class="rail__meter"><span data-rail-pct>000%</span> &nbsp;·&nbsp; <span data-rail-clock>IST 00:00:00</span></span>
+</aside>
+
+<!-- ======================================================================
+     NAV
+     ====================================================================== -->
+<header class="nav">
+  <a class="nav__id" href="#ident" data-magnet>SAGAR CHAUDHARY <span aria-hidden="true">●</span></a>
+  <nav class="nav__links" aria-label="Sections">
+    <a class="nav__link" href="#thesis"><i>02</i>Thesis</a>
+    <a class="nav__link" href="#signal"><i>03</i>Signal</a>
+    <a class="nav__link" href="#archive"><i>04</i>Archive</a>
+    <a class="nav__link" href="#systems"><i>05</i>Systems</a>
+    <a class="nav__link" href="#capability"><i>05</i>Capability</a>
+    <a class="nav__link" href="#trajectory"><i>06</i>Trajectory</a>
+    <a class="nav__link" href="#match"><i>07</i>Match</a>
+    <a class="nav__link" href="#query"><i>08</i>Query</a>
+  </nav>
+  <span class="nav__progress" aria-hidden="true"></span>
+  <div class="nav__tools">
+    <div class="themer">
+      <button class="btn btn--icon" data-theme-toggle
+              aria-haspopup="menu" aria-expanded="false" aria-label="Change palette">
+        <span aria-hidden="true">◐</span>
+      </button>
+      <div class="themer__panel" role="menu"></div>
+    </div>
+    <div class="styler">
+      <button class="btn btn--icon" data-style-toggle
+              aria-haspopup="menu" aria-expanded="false" aria-label="Change style">
+        <span aria-hidden="true">◧</span>
+      </button>
+      <div class="styler__panel" role="menu"></div>
+    </div>
+    <button class="btn btn--icon" data-print aria-label="Print datasheet" title="Print datasheet">
+      <span aria-hidden="true">P</span>
+    </button>
+    <a class="btn btn--star" href="https://github.com/SAGARCHRY0777" target="_blank" rel="noopener noreferrer"
+       data-star-repo="SAGARCHRY0777/SAGARCHRY0777" title="Star my work on GitHub">
+      <span class="btn__star" aria-hidden="true">★</span>
+      <span>Star</span><span class="btn__count" hidden></span>
+    </a>
+    <a class="btn" href="#contact" data-magnet><span class="btn__dot"></span><span>Contact</span></a>
+  </div>
+</header>
+
+<nav class="subnav" aria-label="Sections (compact)">
+  <a href="#thesis">02 Thesis</a>
+  <a href="#signal">03 Signal</a>
+  <a href="#archive">04 Archive</a>
+  <a href="#systems">05 Systems</a>
+  <a href="#capability">05 Capability</a>
+  <a href="#trajectory">06 Trajectory</a>
+  <a href="#match">07 Match</a>
+  <a href="#query">08 Query</a>
+  <a href="#contact">09 Contact</a>
+</nav>
+
+<main class="shell" id="top">
+
+  <!-- ====================================================================
+       SEC.01 — IDENT
+       ==================================================================== -->
+  <section class="hero" id="ident" data-name="IDENT">
+    <div class="hero__fallback" aria-hidden="true"></div>
+    <canvas class="hero__gl" aria-hidden="true"></canvas>
+    <div class="hero__veil" aria-hidden="true"></div>
+
+    <div class="hero__top">
+      <span class="chip chip--live"><span class="chip__lamp"></span>Open to offers · <span data-notice>—</span> notice</span>
+      <span class="chip"><span class="chip__lamp"></span>HSR Layout, Bengaluru</span>
+      <span class="chip chip--data"><span class="chip__lamp"></span>Onsite · Hybrid · Remote</span>
+    </div>
+
+    <div class="wrap">
+      <p class="label label--accent" data-reveal="rise" style="margin-bottom:var(--s-4)">SEC.01 / IDENT</p>
+
+      <h1 class="display hero__name" data-warp>
+        <span class="ln" data-fit data-split data-delay="120" data-step="70">Sagar</span>
+        <span class="ln" data-fit data-split data-delay="260" data-step="70">Chaudhary</span>
+      </h1>
+
+      <div class="hero__meta" data-stagger="90">
+        <div class="stack">
+          <p class="h3" data-reveal="rise">
+            AI engineer for <span class="hot">industrial and manufacturing systems</span>.
+          </p>
+          <p class="lead" data-reveal="rise">
+            I take high-frequency sensor data off an engine test bed over raw TCP/IP,
+            put it on a live dashboard in under a second, train LSTM models to call the
+            failure before it happens, and hang a RAG layer on top so a plant engineer
+            can just ask.
+          </p>
+          <div class="row" data-reveal="rise" style="margin-top:var(--s-3)">
+            <a class="btn btn--primary" href="#match" data-magnet><span class="btn__dot"></span><span>Match a job description</span></a>
+            <a class="btn" href="#systems" data-magnet><span>See the systems</span></a>
+            <a class="btn" href="#resume" data-magnet><span>Resume</span></a>
+          </div>
+        </div>
+
+        <div class="readouts" data-readouts data-stagger="90"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       SEC.02 — THESIS  (pinned, slow)
+       ==================================================================== -->
+  <section class="pin" id="thesis" data-name="THESIS" style="height:330vh">
+    <div class="pin__stage">
+      <div class="pin__lines">
+        <p class="pin__line is-on">Most AI work stops at the notebook.</p>
+        <p class="pin__line">I start at the sensor.</p>
+        <p class="pin__line">Raw TCP/IP off the test bed. Sub-second to the dashboard.</p>
+        <p class="pin__line">LSTM forecasting on the live run — the anomaly is flagged before the part fails.</p>
+        <p class="pin__line">Then a RAG layer over the test reports, so nobody digs through a PDF again.</p>
+        <p class="pin__line">Signal <span class="hot">to</span> decision. That is the whole loop.</p>
+      </div>
+      <span class="pin__progress" aria-hidden="true"><i></i></span>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       SEC.03 — SIGNAL
+       ==================================================================== -->
+  <section class="section" id="signal" data-name="SIGNAL">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-head__code" data-scramble>SEC.03 / SIGNAL</p>
+        <h2 class="display h2" data-split data-step="45">Anomaly detection, running here</h2>
+        <p class="sec-head__spec">
+          Trailing-window mean and σ, EWMA-smoothed z-score, threshold with
+          hysteresis — and the same buffer through a 256-point FFT, in orders
+          of shaft speed. An illustrative detector on a synthetic signal.
+        </p>
+      </header>
+
+      <div class="grid">
+        <div class="col-8">
+          <div class="panel" data-reveal="lift">
+            <div class="panel__bar">
+              <span class="label label--trace">VIB-01 · live</span>
+              <span class="label">window 110 · ewma 0.28</span>
+            </div>
+            <canvas class="signal__canvas" data-signal aria-label="Live vibration trace with anomaly band"></canvas>
+
+            <div class="signal__stats">
+              <div class="stat">
+                <div class="stat__v" data-sig="state" data-state="NOMINAL">NOMINAL</div>
+                <div class="label">State</div>
+              </div>
+              <div class="stat">
+                <div class="stat__v" data-sig="z">0.00</div>
+                <div class="label">z-score (ewma)</div>
+              </div>
+              <div class="stat">
+                <div class="stat__v" data-sig="sd">0.000</div>
+                <div class="label">σ, trailing</div>
+              </div>
+              <div class="stat">
+                <div class="stat__v" data-sig="thr">3.60 σ</div>
+                <div class="label">Threshold</div>
+              </div>
+            </div>
+
+            <div class="signal__controls">
+              <button class="btn" data-sig-inject data-magnet><span class="btn__dot"></span><span>Inject bearing fault</span></button>
+
+              <span class="seg" role="group" aria-label="Analysis domain">
+                <button class="seg__b is-on" data-sig-mode="time" aria-pressed="true">Time</button>
+                <button class="seg__b" data-sig-mode="spectrum" aria-pressed="false">Spectrum</button>
+              </span>
+
+              <label class="label" for="sens">Sensitivity</label>
+              <input class="slider" id="sens" type="range" min="1" max="10" step="1" value="6" data-sig-sens>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-4 stack">
+          <p class="body dim" data-reveal="rise">
+            Press <em style="font-style:normal;color:var(--sodium)">inject</em>. A bearing-defect
+            signature is added to the trace: an impulsive high-frequency ring that grows
+            and decays. For the first few samples the amplitude still sits inside the
+            envelope — you cannot see it. The z-score already can.
+          </p>
+          <p class="body dim" data-reveal="rise">
+            That gap, between when a detector knows and when a human would, is the
+            entire commercial case for catching faults early. Turn the sensitivity up
+            and it fires earlier and false-alarms more; turn it down and it goes quiet.
+            Choosing that number is most of the job.
+          </p>
+          <p class="body dim" data-reveal="rise">
+            Now switch to <em style="font-style:normal;color:var(--sodium)">spectrum</em>
+            and inject again. The same buffer, through a 256-point FFT, plotted in orders
+            of shaft speed. The fault that was invisible in the time trace stands straight
+            up at <em style="font-style:normal;color:var(--sodium)">7.2X</em>. Rotating
+            machinery is diagnosed in the frequency domain, not the time domain — this is why.
+          </p>
+          <p class="note" data-reveal="rise">
+            Synthetic signal, real detector. Plant data stays with the plant.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ====================================================================
+       SEC.04 — ARCHIVE
+       ==================================================================== -->
+  <section class="section" id="archive" data-name="ARCHIVE">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-head__code" data-scramble>SEC.04 / ARCHIVE</p>
+        <h2 class="display h2" data-split data-step="45">A sample a second, for hours</h2>
+        <p class="sec-head__spec">
+          What a historian actually stores, and the error bound it promises
+          in exchange. Swinging-door compression, running here.
+        </p>
+      </header>
+
+      <div class="grid">
+        <div class="col-8">
+          <div class="panel" data-reveal="lift">
+            <div class="panel__bar">
+              <span class="label label--trace">TE-204 &middot; 30 min run</span>
+              <span class="label">swinging door &middot; tolerance <span data-arc="band">&plusmn;6.0 &deg;C</span> &middot; corridor <span data-arc="corridor">&plusmn;3.00 &deg;C</span></span>
+            </div>
+            <canvas class="archive__scope" data-archive
+                    aria-label="Raw temperature record with the points a historian would store"></canvas>
+
+            <div class="signal__stats">
+              <div class="stat"><div class="stat__v" data-arc="in">1800</div><div class="label">Samples in</div></div>
+              <div class="stat"><div class="stat__v" data-arc="kept">0</div><div class="label">Points stored</div></div>
+              <div class="stat"><div class="stat__v" data-arc="ratio">0:1</div><div class="label">Compression</div></div>
+              <div class="stat"><div class="stat__v" data-arc="err" data-state="NOMINAL">0.00 &deg;C</div><div class="label">Max error, measured</div></div>
+            </div>
+
+            <div class="signal__controls">
+              <button class="btn" data-arc-regen data-magnet><span class="btn__dot"></span><span>New run</span></button>
+              <label class="label" for="band">Tolerance</label>
+              <input class="slider" id="band" type="range" min="5" max="150" step="1" value="60" data-arc-band>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-4 stack">
+          <p class="body dim" data-reveal="rise">
+            The pale line is every sample the thermocouple produced. The bright
+            line is what a trend client draws back from the handful of points
+            actually written to disk &mdash; the sodium dots. Widen the deadband
+            and watch the ratio climb.
+          </p>
+          <p class="body dim" data-reveal="rise">
+            The promise is worth stating precisely, because it is easy to get
+            wrong. The door swings inside a corridor of half-width E from the
+            last stored point &mdash; but the line drawn back joins stored
+            <em style="font-style:normal">samples</em>, each of which may sit E
+            off that corridor, so the reconstruction is bounded by
+            <em style="font-style:normal;color:var(--sodium)">2E</em>. The slider
+            therefore sets the tolerance you are willing to accept, and the
+            corridor is half of it.
+          </p>
+          <p class="body dim" data-reveal="rise">
+            <em style="font-style:normal;color:var(--sodium)">Max error</em> is
+            measured, not asserted: the chart rebuilds the reconstruction and
+            compares it against all 1800 originals. A test over 240 generated
+            runs holds it under the stated tolerance every time.
+          </p>
+          <p class="note" data-reveal="rise">
+            Decimation would keep every tenth sample and lose the transients.
+            This keeps the corners and throws away the straight runs.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       MARQUEE
+       ==================================================================== -->
+  <div class="marquee" data-speed="0.4" aria-hidden="true">
+    <div class="marquee__track" data-marquee="tech"></div>
+  </div>
+  <div class="marquee" data-dir="rtl" data-speed="0.28" aria-hidden="true">
+    <div class="marquee__track" data-marquee="domain"></div>
+  </div>
+
+  <!-- ====================================================================
+       SEC.04 — SYSTEMS
+       ==================================================================== -->
+  <section class="section" id="systems" data-name="SYSTEMS">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-head__code" data-scramble>SEC.04 / SYSTEMS</p>
+        <h2 class="display h2" data-split data-step="45">Nine systems, shipped</h2>
+        <p class="sec-head__spec">
+          Six built inside the role at Deevia Software, three independent.
+          Open one for the engineering detail and the exact stack.
+        </p>
+      </header>
+
+      <div class="patchbay" data-patchbay role="group" aria-label="Resume variant lanes"></div>
+      <p class="label patch-readout" data-patch-readout style="margin-bottom:var(--s-4)"></p>
+
+      <div class="systems" data-systems data-stagger="60"></div>
+
+      <div class="grid" style="margin-top:var(--s-8)">
+        <div class="col-8">
+          <div class="panel" data-reveal="lift">
+            <div class="panel__bar">
+              <span class="label label--accent">BENCH / admission control - Inferno</span>
+              <span class="label">batch 8-or-5 &middot; HIGH 60 &middot; LOW 24</span>
+            </div>
+            <canvas class="bench__scope" data-bench aria-label="Queue depth trace with shedding spans"></canvas>
+            <div class="signal__stats">
+              <div class="stat"><div class="stat__v" data-bench="state" data-state="NOMINAL">ADMITTING</div><div class="label">Gateway</div></div>
+              <div class="stat"><div class="stat__v" data-bench="rate">115</div><div class="label">req/s in</div></div>
+              <div class="stat"><div class="stat__v" data-bench="depth">0</div><div class="label">Queue depth</div></div>
+              <div class="stat"><div class="stat__v" data-bench="rej">0</div><div class="label">429 sent</div></div>
+            </div>
+            <div class="bench__deck">
+              <span class="knob" data-bench-knob><span class="knob__arm" data-bench-arm aria-hidden="true"></span></span>
+              <span class="knob__label">
+                <span class="label label--accent">REQ/S - crank it</span>
+                <span class="label">drag the knob, or arrow keys</span>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="col-4 stack">
+          <p class="body dim" data-reveal="rise">
+            This is Inferno's admission control, operable. Crank the load past what
+            the workers clear and queue depth climbs; at the <em style="font-style:normal;color:var(--sodium)">HIGH</em>
+            watermark the gateway sheds with 429 + Retry-After, and it only re-admits
+            below <em style="font-style:normal;color:var(--sodium)">LOW</em>.
+          </p>
+          <p class="body dim" data-reveal="rise">
+            The gap between the two watermarks is hysteresis. Without it the gate
+            chatters at the boundary; with it the system settles. Same latch as the
+            anomaly detector above - it is the recurring trick of stable systems.
+          </p>
+          <p class="note" data-reveal="rise">
+            Poisson arrivals, size-or-timeout batching, dual watermarks - the same
+            mechanics as the production bullets, one screen up.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       SEC.05 — CAPABILITY
+       ==================================================================== -->
+  <section class="section" id="capability" data-name="CAPABILITY">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-head__code" data-scramble>SEC.05 / CAPABILITY</p>
+        <h2 class="display h2" data-split data-step="45">What is actually in the toolbox</h2>
+        <p class="sec-head__spec">
+          Compiled from the same profile the resumes are generated from.
+          Nothing appears here that is not used in a system above.
+        </p>
+      </header>
+
+      <div class="caps" data-caps data-stagger="70"></div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       SEC.06 — TRAJECTORY
+       ==================================================================== -->
+  <section class="section" id="trajectory" data-name="TRAJECTORY">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-head__code" data-scramble>SEC.06 / TRAJECTORY</p>
+        <h2 class="display h2" data-split data-step="45">How it got here</h2>
+        <p class="sec-head__spec">
+          Seven-month internship converted to full-time. Sixteen months of
+          production AI experience as of today.
+        </p>
+      </header>
+
+      <div class="grid">
+        <div class="col-7 stack-6">
+          <div>
+            <p class="label" style="margin-bottom:var(--s-3)">Trend cursor - drag to interrogate any month</p>
+            <div data-historian></div>
+          </div>
+          <div class="tl" data-timeline></div>
+        </div>
+        <div class="col-4 col-4--right stack-6">
+          <figure class="portrait" data-portrait data-reveal="lift"></figure>
+
+          <div>
+            <p class="label" style="margin-bottom:var(--s-4)">Availability</p>
+            <ul class="stack mono" data-availability style="gap:var(--s-3)"></ul>
+          </div>
+
+          <div id="resume">
+            <p class="label" style="margin-bottom:var(--s-3)">Resume — six variants</p>
+            <div class="dl" data-downloads></div>
+            <p class="note" style="margin-top:var(--s-3)">
+              Same facts, different emphasis. Section 07 picks the right one for a
+              given job description.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:var(--s-8)">
+        <p class="label" style="margin-bottom:var(--s-3)">Annunciator - recognition &amp; certification. Flashing tiles are unacknowledged; click to ACK. An acked certificate opens its verification page at the issuer.</p>
+        <div class="annunciator" data-annunciator></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       SEC.07 — MATCH
+       ==================================================================== -->
+  <section class="section" id="match" data-name="MATCH">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-head__code" data-scramble>SEC.07 / MATCH</p>
+        <h2 class="display h2" data-split data-step="45">Paste the job. Get the honest answer.</h2>
+        <p class="sec-head__spec">
+          Coverage against the real vocabulary, the gaps named out loud, and
+          which of the <span data-resume-count>six</span> resume variants this role should get.
+        </p>
+      </header>
+
+      <div class="grid">
+        <div class="col-5">
+          <div class="panel" data-reveal="lift">
+            <div class="panel__bar">
+              <span class="label label--accent">INPUT / job description</span>
+              <span class="label">Ctrl/⌘ + Enter</span>
+            </div>
+            <textarea class="console__io" data-jd-input rows="12" aria-label="Job description"
+              placeholder="Paste the full job description here…"></textarea>
+            <div class="signal__controls">
+              <button class="btn btn--primary" data-jd-run data-magnet><span class="btn__dot"></span><span>Analyse</span></button>
+              <button class="btn" data-jd-clear><span>Clear</span></button>
+            </div>
+          </div>
+
+          <div class="row" style="margin-top:var(--s-4)">
+            <span class="label">Try one</span>
+            <button class="chipbtn" data-jd-sample="industrial">Industrial</button>
+            <button class="chipbtn" data-jd-sample="genai">GenAI</button>
+            <button class="chipbtn" data-jd-sample="cv">Computer vision</button>
+          </div>
+        </div>
+
+        <div class="col-7">
+          <div class="panel" data-tilt="3" data-reveal="lift" style="--rv-delay:120ms">
+            <div class="panel__bar">
+              <span class="label label--trace">OUTPUT / coverage report</span>
+              <span class="label">local · no network</span>
+            </div>
+            <div class="console__out" data-jd-out aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       SEC.08 — QUERY
+       ==================================================================== -->
+  <section class="section" id="query" data-name="QUERY">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-head__code" data-scramble>SEC.08 / QUERY</p>
+        <h2 class="display h2" data-split data-step="45">Ask, and get a cited answer</h2>
+        <p class="sec-head__spec">
+          TF-IDF retrieval over <span data-fact-count>the</span> facts compiled from profile.json. There is
+          no generation step, so it cannot invent an answer — it either cites
+          one or says it does not have one.
+        </p>
+      </header>
+
+      <div class="panel" data-reveal="lift">
+        <div class="panel__bar">
+          <span class="label label--accent">QUERY / grounded retrieval</span>
+          <span class="label">corpus <span data-fact-count>&mdash;</span> · sources cited</span>
+        </div>
+        <div class="panel__body">
+          <div class="row" style="margin-bottom:var(--s-4)">
+            <input class="console__io" data-q-input aria-label="Question about the profile"
+              style="min-height:auto;padding:var(--s-3) var(--s-4);flex:1;border:1px solid var(--rule);border-radius:6px"
+              placeholder="What has he built with LangGraph?">
+            <button class="btn btn--primary" data-q-run data-magnet><span class="btn__dot"></span><span>Ask</span></button>
+          </div>
+
+          <div class="row" style="margin-bottom:var(--s-5)">
+            <span class="label">Presets</span>
+            <button class="chipbtn" data-q-preset>What has he built with LangGraph?</button>
+            <button class="chipbtn" data-q-preset>How does he handle backpressure?</button>
+            <button class="chipbtn" data-q-preset>LiDAR camera fusion</button>
+            <button class="chipbtn" data-q-preset>What is his notice period?</button>
+          </div>
+
+          <p class="answer" data-q-out aria-live="polite">Ask a question, or press a preset.</p>
+          <div class="answer__src" data-q-src></div>
+        </div>
+      </div>
+
+      <p class="note" style="margin-top:var(--s-5);max-width:76ch">
+        Everything here runs in this tab: TF-IDF over the fact corpus, no network
+        call and no language model. That is a design choice, not a limitation —
+        a retriever that cannot generate also cannot hallucinate, so every answer
+        on this page is a sentence from the profile with its source attached.
+      </p>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       SEC.09 — CONTACT
+       ==================================================================== -->
+  <section class="section" id="contact" data-name="CONTACT">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="sec-head__code" data-scramble>SEC.09 / CONTACT</p>
+        <h2 class="display h2" data-split data-step="45">Open to industrial AI roles</h2>
+        <p class="sec-head__spec">
+          Bengaluru first, then Pune, Hyderabad, Mumbai and NCR. Onsite,
+          hybrid or remote. International remote only.
+        </p>
+      </header>
+
+      <div data-contact data-stagger="80"></div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================================================================
+     FOOTER
+     ====================================================================== -->
+<footer class="foot shell">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div class="stack">
+        <p class="label">Availability</p>
+        <p class="mono dim"><span data-notice>—</span> notice, negotiable.<br>Open to relocation across India.</p>
+        <p class="label" style="margin-top:var(--s-3)">Run hours - live</p>
+        <span class="odo" data-odometer></span>
+
+        <div data-visits hidden>
+          <p class="label" style="margin-top:var(--s-4)">Visitors &mdash; all time</p>
+          <p class="mono"><span data-visits-total>&mdash;</span> visits
+            <span class="dim" data-visits-unique></span></p>
+        </div>
+      </div>
+      <div class="stack">
+        <p class="label">Certification</p>
+        <ul class="stack" data-certs style="gap:var(--s-2)"></ul>
+      </div>
+      <div class="stack">
+        <p class="label">Colophon</p>
+        <p class="mono dim">
+          Hand-written HTML, CSS and vanilla JS. No framework, no build step.
+          Content generated from <code>profile.json</code> — the same file the
+          resume pipeline reads. Hero is a WebGL2 contour field; the scopes run a
+          real detector, a real FFT and a real swinging-door archiver on synthetic
+          signals. One external request, for the visit count — no third-party
+          script executes here, and nothing sets a cookie.
+        </p>
+      </div>
+      <div class="stack">
+        <p class="label">Elsewhere</p>
+        <p class="stack mono" style="gap:var(--s-2)">
+          <a class="link-out" href="https://github.com/SAGARCHRY0777" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="link-out" href="https://www.linkedin.com/in/sagar-chaudhary777/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="link-out" href="demo/inferno/" target="_blank" rel="noopener" title="Free-tier host: sleeps between visits. This page shows the wake-up and forwards you when the instance answers.">Inferno, live ↗ (wakes in ~30 s)</a>
+        </p>
+      </div>
+    </div>
+
+    <div style="margin-top:var(--s-6)">
+      <p class="label" style="margin-bottom:var(--s-3)">This page, monitoring itself</p>
+      <div class="selftel" data-selftel></div>
+    </div>
+
+    <div class="foot__bar">
+      <span class="label">© <span data-year>2026</span> Sagar Chaudhary · Bengaluru, India</span>
+      <span class="label">Built for signal, not for decoration</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" aria-label="Back to top">
+  <span aria-hidden="true">↑</span>
+</button>
+
+<script type="module" src="js/main.js"></script>
+<script type="module" src="js/star.js"></script>
+</body>
+</html>
